@@ -5,7 +5,10 @@ const SOCIAL_LINKS = {
   linkedin: "https://www.linkedin.com/in/harshgoyal0909/",
   whatsapp: "https://wa.me/919518208840",
   phone: "+91 95182 08840",
-  aisensyBotId: "aabma0"
+  aisensyBotId: "aabma0",
+  legalEntity: "The Green Realty",
+  brandName: "Property Guys Estate",
+  city: "Gurugram, Haryana, India"
 };
 
 const FOUNDERS_CHOICE_SLUGS = [

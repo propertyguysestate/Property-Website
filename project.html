@@ -6,21 +6,25 @@
   <title>Project Details | Property Guys Estate</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
   <style>
-    :root { --navy: #0f172a; --gold: #c49a35; --bg: #f8fafc; --border: #e2e8f0; }
+    :root { --navy: #0f172a; --gold: #c49a35; --bg: #f8fafc; --border: #e2e8f0; --muted: #64748b; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--navy); }
     .topbar { background: var(--navy); color: #fff; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
     .topbar a { color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; }
-    .wrap { max-width: 960px; margin: 32px auto; padding: 0 20px; }
-    .panel { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+    .wrap { max-width: 980px; margin: 32px auto; padding: 0 20px; }
+    .panel { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 28px; box-shadow: 0 8px 24px rgba(15,23,42,0.06); }
     h1 { font-family: 'Playfair Display', serif; font-size: 30px; margin: 8px 0; }
     .kicker { color: var(--gold); font-size: 12px; font-weight: 700; text-transform: uppercase; }
     .meta { color: #475569; font-size: 15px; margin-bottom: 18px; }
-    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px; }
+    .spec-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 18px 0; }
+    .spec-box { background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .spec-label { font-size: 11px; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+    .spec-val { font-size: 14px; font-weight: 600; margin-top: 3px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
     .btn { padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; }
     .btn-wa { background: #22c55e; color: #fff; }
     .btn-video { background: #dc2626; color: #fff; }
-    .btn-outline { border: 1px solid var(--border); color: var(--navy); }
+    .note { margin-top: 18px; font-size: 12px; color: var(--muted); }
   </style>
 </head>
 <body>
@@ -33,6 +37,7 @@
   <script>
     const slug = new URLSearchParams(window.location.search).get("slug");
     const p = PROJECTS.find(x => x.slug === slug) || PROJECTS[0];
+    const isFC = FOUNDERS_CHOICE_SLUGS.includes(p.slug);
     const videoHref = PROJECT_VIDEOS[p.slug] || SOCIAL_LINKS.youtube;
     const videoId = getYouTubeId(PROJECT_VIDEOS[p.slug] || "");
     const videoCardHtml = videoId ? `
@@ -45,15 +50,23 @@
       </a>
     ` : "";
     document.getElementById("detailRoot").innerHTML = `
-      <div class="kicker">${p.corridor} · ${p.type} · ${p.developer}</div>
+      <div class="kicker">${p.corridor} · ${p.type} · ${p.developer}${isFC ? " · Founder's Choice" : ""}</div>
       <h1>${p.name}</h1>
-      <div class="meta">${p.config} — ${p.location} · <strong>${p.price}</strong></div>
+      <div class="meta">${p.location}</div>
+      <div class="spec-grid">
+        <div class="spec-box"><div class="spec-label">Configuration</div><div class="spec-val">${p.config}</div></div>
+        <div class="spec-box"><div class="spec-label">Indicative Price</div><div class="spec-val">${p.price}</div></div>
+        <div class="spec-box"><div class="spec-label">Developer</div><div class="spec-val">${p.developer}</div></div>
+        <div class="spec-box"><div class="spec-label">Corridor</div><div class="spec-val">${p.corridor}</div></div>
+      </div>
       ${videoCardHtml}
       <div class="cta-row">
         <a href="https://wa.me/919518208840?text=${encodeURIComponent("Hi Harsh, I am interested in " + p.name)}" target="_blank" rel="noopener" class="btn btn-wa">WhatsApp +91 95182 08840</a>
         <a href="${videoHref}" target="_blank" rel="noopener" class="btn btn-video">${videoId ? "Open on YouTube" : "Browse YouTube Channel"}</a>
       </div>
+      <div class="note">Advisory by Property Guys Estate (Legal Entity: The Green Realty). Verify statutory RERA details before booking.</div>
     `;
   </script>
+  <script src="https://widgets.aisensy.com/widget-button/index.min.js" data-widget-id="aabma0" async></script>
 </body>
 </html>
