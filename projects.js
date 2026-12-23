@@ -1,4 +1,4 @@
-// Property Guys Estate - Finalized Merged Data (Zero JMS, 125 Long-Form Video Tours, Complete Pricing)
+// Property Guys Estate - Complete Merged Data (Zero JMS, 125 Long-Form Video Tours, Full Project Details)
 const SOCIAL_LINKS = {
   youtube: "https://www.youtube.com/@propertyguysgurgaon",
   instagram: "https://www.instagram.com/propertyguysgurgaon/",
@@ -49,7 +49,15 @@ const PROJECTS = [
     "type": "Builder Floor",
     "developer": "Adani Realty",
     "price": "Price on Request",
-    "config": "4 BHK + Lounge (502 Sq. Yd.)"
+    "config": "4 BHK + Lounge (502 Sq. Yd.)",
+    "displayCorridor": "Golf Course Extension",
+    "overview": "Adani Samsara Sec 65 Floor by Adani Realty is a curated builder floor offering situated at Sector 65, Golf Course Extension, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Golf Course Extension.",
+    "highlights": [
+      "Configuration: 4 BHK + Lounge (502 Sq. Yd.)",
+      "Corridor: Golf Course Extension",
+      "Developer: Adani Realty",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "gcr-502-sqyd-builder-floor",
@@ -59,7 +67,15 @@ const PROJECTS = [
     "type": "Builder Floor",
     "developer": "Property Guys Estate",
     "price": "₹5.5 Cr*",
-    "config": "4 BHK+ Park Facing (502 Sq. Yd.)"
+    "config": "4 BHK+ Park Facing (502 Sq. Yd.)",
+    "displayCorridor": "Golf Course Road",
+    "overview": "GCR 502 Sq.Yd 4BHK+ Builder Floor by Property Guys Estate is a curated builder floor offering situated at Golf Course Road, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Golf Course Road.",
+    "highlights": [
+      "Configuration: 4 BHK+ Park Facing (502 Sq. Yd.)",
+      "Corridor: Golf Course Road",
+      "Developer: Property Guys Estate",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "ats-triumph-super-villa",
@@ -69,7 +85,15 @@ const PROJECTS = [
     "type": "Villa",
     "developer": "ATS Group",
     "price": "₹9 Cr*",
-    "config": "Quadruplex & FivePlex Private Villa"
+    "config": "Quadruplex & FivePlex Private Villa",
+    "displayCorridor": "Dwarka Expressway",
+    "overview": "ATS Triumph Super Villa (Quadruplex & FivePlex) by ATS Group is a curated villa offering situated at Sector 104, Dwarka Expressway, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dwarka Expressway.",
+    "highlights": [
+      "Configuration: Quadruplex & FivePlex Private Villa",
+      "Corridor: Dwarka Expressway",
+      "Developer: ATS Group",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "ats-triumph-triplex-penthouse",
@@ -79,7 +103,15 @@ const PROJECTS = [
     "type": "Villa",
     "developer": "ATS Group",
     "price": "Price on Request",
-    "config": "Triplex Penthouse & Exotic Villa"
+    "config": "Triplex Penthouse & Exotic Villa",
+    "displayCorridor": "Dwarka Expressway",
+    "overview": "ATS Triumph Triplex Penthouse & Exotic Villa by ATS Group is a curated villa offering situated at Sector 104, Dwarka Expressway, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dwarka Expressway.",
+    "highlights": [
+      "Configuration: Triplex Penthouse & Exotic Villa",
+      "Corridor: Dwarka Expressway",
+      "Developer: ATS Group",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "ats-sanctuary-105",
@@ -89,7 +121,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "ATS Homekraft",
     "price": "₹2.9 Cr Onwards",
-    "config": "3 & 4 BHK Apartments"
+    "config": "3 & 4 BHK Apartments",
+    "displayCorridor": "Dwarka Expressway",
+    "overview": "ATS Sanctuary 105 by ATS Homekraft is a curated residential offering situated at Sector 105, Dwarka Expressway, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dwarka Expressway.",
+    "highlights": [
+      "Configuration: 3 & 4 BHK Apartments",
+      "Corridor: Dwarka Expressway",
+      "Developer: ATS Homekraft",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "the-grove-at-sanctuary-105",
@@ -99,7 +139,15 @@ const PROJECTS = [
     "type": "Commercial",
     "developer": "ATS Homekraft",
     "price": "Under ₹1 Cr*",
-    "config": "Fully Furnished Studio Apartments"
+    "config": "Fully Furnished Studio Apartments",
+    "displayCorridor": "Dwarka Expressway",
+    "overview": "The Grove at Sanctuary 105 by ATS Homekraft is a curated commercial offering situated at Sector 105, Dwarka Expressway, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dwarka Expressway.",
+    "highlights": [
+      "Configuration: Fully Furnished Studio Apartments",
+      "Corridor: Dwarka Expressway",
+      "Developer: ATS Homekraft",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "adani-the-marq-102",
@@ -109,7 +157,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Adani Realty",
     "price": "₹3.3 Cr Onwards",
-    "config": "3 & 4 BHK Luxury Flats"
+    "config": "3 & 4 BHK Luxury Flats",
+    "displayCorridor": "Dwarka Expressway",
+    "overview": "Adani The Marq 102 by Adani Realty is a curated residential offering situated at Sector 102, Dwarka Expressway, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dwarka Expressway.",
+    "highlights": [
+      "Configuration: 3 & 4 BHK Luxury Flats",
+      "Corridor: Dwarka Expressway",
+      "Developer: Adani Realty",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "m3m-jacob-co-at-scda",
@@ -119,7 +175,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "M3M India",
     "price": "Price on Request",
-    "config": "Branded Luxury Residences"
+    "config": "Branded Luxury Residences",
+    "displayCorridor": "Dwarka Expressway",
+    "overview": "M3M Jacob & Co at SCDA by M3M India is a curated residential offering situated at Sector 113, Dwarka Expressway, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dwarka Expressway.",
+    "highlights": [
+      "Configuration: Branded Luxury Residences",
+      "Corridor: Dwarka Expressway",
+      "Developer: M3M India",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "l-t-aravista",
@@ -129,7 +193,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "L&T Realty",
     "price": "Price on Request",
-    "config": "Ultra-Luxury Residences"
+    "config": "Ultra-Luxury Residences",
+    "displayCorridor": "Golf Course Extension",
+    "overview": "L&T Aravista by L&T Realty is a curated residential offering situated at Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Golf Course Extension.",
+    "highlights": [
+      "Configuration: Ultra-Luxury Residences",
+      "Corridor: Golf Course Extension",
+      "Developer: L&T Realty",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "dlf-the-virmont",
@@ -139,7 +211,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "DLF",
     "price": "Price on Request",
-    "config": "Luxury Residences"
+    "config": "Luxury Residences",
+    "displayCorridor": "Golf Course Road",
+    "overview": "DLF The Virmont by DLF is a curated residential offering situated at Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Golf Course Road.",
+    "highlights": [
+      "Configuration: Luxury Residences",
+      "Corridor: Golf Course Road",
+      "Developer: DLF",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "pioneer-alura",
@@ -149,7 +229,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Pioneer Urban",
     "price": "Price on Request",
-    "config": "Luxury Residences"
+    "config": "Luxury Residences",
+    "displayCorridor": "Golf Course Extension",
+    "overview": "Pioneer Alura by Pioneer Urban is a curated residential offering situated at Golf Course Extension, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Golf Course Extension.",
+    "highlights": [
+      "Configuration: Luxury Residences",
+      "Corridor: Golf Course Extension",
+      "Developer: Pioneer Urban",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "sec-60-gated-4bhk-builder-floor",
@@ -159,7 +247,15 @@ const PROJECTS = [
     "type": "Builder Floor",
     "developer": "Property Guys Estate",
     "price": "Price on Request",
-    "config": "4 BHK + Servant & Office (300 Sq. Yd.)"
+    "config": "4 BHK + Servant & Office (300 Sq. Yd.)",
+    "displayCorridor": "Golf Course Extension",
+    "overview": "Sec 60 Gated 4BHK Builder Floor by Property Guys Estate is a curated builder floor offering situated at Sector 60, Golf Course Extension, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Golf Course Extension.",
+    "highlights": [
+      "Configuration: 4 BHK + Servant & Office (300 Sq. Yd.)",
+      "Corridor: Golf Course Extension",
+      "Developer: Property Guys Estate",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "gcre-418-sqyd-2-side-open-floor",
@@ -169,7 +265,15 @@ const PROJECTS = [
     "type": "Builder Floor",
     "developer": "Property Guys Estate",
     "price": "₹4.18 Cr*",
-    "config": "4 BHK Park Facing (418 Sq. Yd.)"
+    "config": "4 BHK Park Facing (418 Sq. Yd.)",
+    "displayCorridor": "Golf Course Extension",
+    "overview": "GCRE 418 Sq.Yd 2-Side Open Floor by Property Guys Estate is a curated builder floor offering situated at Golf Course Extension, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Golf Course Extension.",
+    "highlights": [
+      "Configuration: 4 BHK Park Facing (418 Sq. Yd.)",
+      "Corridor: Golf Course Extension",
+      "Developer: Property Guys Estate",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "suncity-vatsal-valley-floors",
@@ -179,7 +283,15 @@ const PROJECTS = [
     "type": "Builder Floor",
     "developer": "Suncity",
     "price": "₹1.35 Cr*",
-    "config": "Ready to Move 2 & 3 BHK Floors"
+    "config": "Ready to Move 2 & 3 BHK Floors",
+    "displayCorridor": "Golf Course Road",
+    "overview": "Suncity Vatsal Valley Floors by Suncity is a curated builder floor offering situated at Gurugram–Faridabad Road, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Golf Course Road.",
+    "highlights": [
+      "Configuration: Ready to Move 2 & 3 BHK Floors",
+      "Corridor: Golf Course Road",
+      "Developer: Suncity",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "dlf-phase-2-4bhk-builder-floor",
@@ -189,7 +301,15 @@ const PROJECTS = [
     "type": "Builder Floor",
     "developer": "DLF",
     "price": "Price on Request",
-    "config": "Ready to Move 4 BHK Floor"
+    "config": "Ready to Move 4 BHK Floor",
+    "displayCorridor": "Golf Course Road",
+    "overview": "DLF Phase 2 4BHK Builder Floor by DLF is a curated builder floor offering situated at DLF Phase 2, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Golf Course Road.",
+    "highlights": [
+      "Configuration: Ready to Move 4 BHK Floor",
+      "Corridor: Golf Course Road",
+      "Developer: DLF",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "dlf-phase-2-corner-4bhk-floor",
@@ -199,7 +319,15 @@ const PROJECTS = [
     "type": "Builder Floor",
     "developer": "DLF",
     "price": "Price on Request",
-    "config": "Corner 4 BHK Ready to Move"
+    "config": "Corner 4 BHK Ready to Move",
+    "displayCorridor": "Golf Course Road",
+    "overview": "DLF Phase 2 Corner 4BHK Floor by DLF is a curated builder floor offering situated at DLF Phase 2, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Golf Course Road.",
+    "highlights": [
+      "Configuration: Corner 4 BHK Ready to Move",
+      "Corridor: Golf Course Road",
+      "Developer: DLF",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "ganga-kashi-residences-89",
@@ -209,7 +337,15 @@ const PROJECTS = [
     "type": "Builder Floor",
     "developer": "Ganga Realty",
     "price": "₹2.5 Cr*",
-    "config": "3 BHK + Servant Low Rise Floors"
+    "config": "3 BHK + Servant Low Rise Floors",
+    "displayCorridor": "New Gurgaon",
+    "overview": "Ganga Kashi Residences 89 by Ganga Realty is a curated builder floor offering situated at Sector 89, New Gurgaon, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along New Gurgaon.",
+    "highlights": [
+      "Configuration: 3 BHK + Servant Low Rise Floors",
+      "Corridor: New Gurgaon",
+      "Developer: Ganga Realty",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "ganga-liv-90",
@@ -219,7 +355,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Ganga Realty",
     "price": "Price on Request",
-    "config": "European Boutique Residences"
+    "config": "European Boutique Residences",
+    "displayCorridor": "New Gurgaon",
+    "overview": "Ganga Liv 90 by Ganga Realty is a curated residential offering situated at Sector 90, New Gurgaon, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along New Gurgaon.",
+    "highlights": [
+      "Configuration: European Boutique Residences",
+      "Corridor: New Gurgaon",
+      "Developer: Ganga Realty",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "central-park-delphine-104",
@@ -229,7 +373,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Central Park",
     "price": "Price on Request",
-    "config": "7-Star Suites & Residences"
+    "config": "7-Star Suites & Residences",
+    "displayCorridor": "Dwarka Expressway",
+    "overview": "Central Park Delphine 104 by Central Park is a curated residential offering situated at Sector 104, Dwarka Expressway, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dwarka Expressway.",
+    "highlights": [
+      "Configuration: 7-Star Suites & Residences",
+      "Corridor: Dwarka Expressway",
+      "Developer: Central Park",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "ats-grandstand-99a",
@@ -239,7 +391,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "ATS Group",
     "price": "₹2.82 Cr* Onwards",
-    "config": "3 & 4 BHK Apartments"
+    "config": "3 & 4 BHK Apartments",
+    "displayCorridor": "Dwarka Expressway",
+    "overview": "ATS Grandstand 99A by ATS Group is a curated residential offering situated at Sector 99A, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dwarka Expressway.",
+    "highlights": [
+      "Configuration: 3 & 4 BHK Apartments",
+      "Corridor: Dwarka Expressway",
+      "Developer: ATS Group",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "signature-global-titanium-spr-71",
@@ -249,7 +409,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Signature Global",
     "price": "₹5.4 Cr Onwards",
-    "config": "3.5 & 4.5 BHK Apartments"
+    "config": "3.5 & 4.5 BHK Apartments",
+    "displayCorridor": "SPR Road",
+    "overview": "Signature Global Titanium SPR 71 by Signature Global is a curated residential offering situated at Sector 71, SPR Road, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along SPR Road.",
+    "highlights": [
+      "Configuration: 3.5 & 4.5 BHK Apartments",
+      "Corridor: SPR Road",
+      "Developer: Signature Global",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "dlf-privana-north",
@@ -259,7 +427,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "DLF",
     "price": "₹9.35 - 25.00 Cr",
-    "config": "4 BHK & Penthouse Residences"
+    "config": "4 BHK & Penthouse Residences",
+    "displayCorridor": "SPR Road",
+    "overview": "DLF Privana North by DLF is a curated residential offering situated at Sector 76, SPR Road, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along SPR Road.",
+    "highlights": [
+      "Configuration: 4 BHK & Penthouse Residences",
+      "Corridor: SPR Road",
+      "Developer: DLF",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "m3m-route65",
@@ -269,7 +445,15 @@ const PROJECTS = [
     "type": "Commercial",
     "developer": "M3M India",
     "price": "₹50 Lakh Onwards",
-    "config": "High-Street Retail & F&B"
+    "config": "High-Street Retail & F&B",
+    "displayCorridor": "Golf Course Extension",
+    "overview": "M3M Route65 by M3M India is a curated commercial offering situated at Sector 65, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Golf Course Extension.",
+    "highlights": [
+      "Configuration: High-Street Retail & F&B",
+      "Corridor: Golf Course Extension",
+      "Developer: M3M India",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "central-park-the-selene",
@@ -279,7 +463,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Central Park",
     "price": "₹2.5 Cr Onwards",
-    "config": "Luxury Residences"
+    "config": "Luxury Residences",
+    "displayCorridor": "Sohna Road",
+    "overview": "Central Park The Selene by Central Park is a curated residential offering situated at Sector 33, Sohna Road. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Sohna Road.",
+    "highlights": [
+      "Configuration: Luxury Residences",
+      "Corridor: Sohna Road",
+      "Developer: Central Park",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "godrej-aristocrat",
@@ -289,7 +481,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Godrej Properties",
     "price": "₹5.23 - 8.05 Cr",
-    "config": "3 & 4 BHK Forest-Themed Homes"
+    "config": "3 & 4 BHK Forest-Themed Homes",
+    "displayCorridor": "Sohna Road",
+    "overview": "Godrej Aristocrat by Godrej Properties is a curated residential offering situated at Sector 49, Sohna Road, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Sohna Road.",
+    "highlights": [
+      "Configuration: 3 & 4 BHK Forest-Themed Homes",
+      "Corridor: Sohna Road",
+      "Developer: Godrej Properties",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "emaar-serenity-hills",
@@ -299,7 +499,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Emaar India",
     "price": "₹2.99 Cr Onwards",
-    "config": "3 & 4 BHK Apartments"
+    "config": "3 & 4 BHK Apartments",
+    "displayCorridor": "New Gurgaon",
+    "overview": "Emaar Serenity Hills by Emaar India is a curated residential offering situated at Sector 86, New Gurgaon, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along New Gurgaon.",
+    "highlights": [
+      "Configuration: 3 & 4 BHK Apartments",
+      "Corridor: New Gurgaon",
+      "Developer: Emaar India",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "m3m-mansion",
@@ -309,7 +517,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "M3M India",
     "price": "₹6.50 Cr* Onwards",
-    "config": "3.5, 4.5 & 5 BHK Apartments"
+    "config": "3.5, 4.5 & 5 BHK Apartments",
+    "displayCorridor": "Dwarka Expressway",
+    "overview": "M3M Mansion by M3M India is a curated residential offering situated at Sector 113, Dwarka Expressway, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dwarka Expressway.",
+    "highlights": [
+      "Configuration: 3.5, 4.5 & 5 BHK Apartments",
+      "Corridor: Dwarka Expressway",
+      "Developer: M3M India",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "smartworld-the-edition",
@@ -319,7 +535,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Smartworld Developers",
     "price": "₹6.5 Cr Onwards",
-    "config": "3.5 & 4.5 BHK Apartments"
+    "config": "3.5 & 4.5 BHK Apartments",
+    "displayCorridor": "Golf Course Extension",
+    "overview": "Smartworld The Edition by Smartworld Developers is a curated residential offering situated at Sector 66, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Golf Course Extension.",
+    "highlights": [
+      "Configuration: 3.5 & 4.5 BHK Apartments",
+      "Corridor: Golf Course Extension",
+      "Developer: Smartworld Developers",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "dlf-the-camellias",
@@ -329,7 +553,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "DLF",
     "price": "₹45.00 - 95.00 Cr",
-    "config": "4, 5 & 6 BHK Super-Luxury"
+    "config": "4, 5 & 6 BHK Super-Luxury",
+    "displayCorridor": "Golf Course Road",
+    "overview": "DLF The Camellias by DLF is a curated residential offering situated at Sector 42, Golf Course Road, Gurugram. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Golf Course Road.",
+    "highlights": [
+      "Configuration: 4, 5 & 6 BHK Super-Luxury",
+      "Corridor: Golf Course Road",
+      "Developer: DLF",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "kreeva-swaranaya",
@@ -339,7 +571,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Kreeva",
     "price": "₹15.54 - 21.42 Cr",
-    "config": "Luxury Residences"
+    "config": "Luxury Residences",
+    "displayCorridor": "Delhi",
+    "overview": "Kreeva Swaranaya by Kreeva is a curated residential offering situated at New Friends Colony, South Delhi, Delhi. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Delhi.",
+    "highlights": [
+      "Configuration: Luxury Residences",
+      "Corridor: Delhi",
+      "Developer: Kreeva",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "godrej-connaught-one",
@@ -349,7 +589,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Godrej Properties",
     "price": "₹33.17 - 37.16 Cr",
-    "config": "Ultra-Luxury Residences"
+    "config": "Ultra-Luxury Residences",
+    "displayCorridor": "Delhi",
+    "overview": "Godrej Connaught One by Godrej Properties is a curated residential offering situated at Connaught Place, New Delhi, Delhi. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Delhi.",
+    "highlights": [
+      "Configuration: Ultra-Luxury Residences",
+      "Corridor: Delhi",
+      "Developer: Godrej Properties",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "godrej-south-estate",
@@ -359,7 +607,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Godrej Properties",
     "price": "₹5.51 - 10.30 Cr",
-    "config": "2, 3 & 4 BHK Luxury Apartments"
+    "config": "2, 3 & 4 BHK Luxury Apartments",
+    "displayCorridor": "Delhi",
+    "overview": "Godrej South Estate by Godrej Properties is a curated residential offering situated at Okhla, South East Delhi, Delhi. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Delhi.",
+    "highlights": [
+      "Configuration: 2, 3 & 4 BHK Luxury Apartments",
+      "Corridor: Delhi",
+      "Developer: Godrej Properties",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "godrej-ashok-vihar",
@@ -369,7 +625,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Godrej Properties",
     "price": "Price on Request",
-    "config": "Luxury Apartments"
+    "config": "Luxury Apartments",
+    "displayCorridor": "Delhi",
+    "overview": "Godrej Ashok Vihar by Godrej Properties is a curated residential offering situated at Ashok Vihar, North West Delhi, Delhi. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Delhi.",
+    "highlights": [
+      "Configuration: Luxury Apartments",
+      "Corridor: Delhi",
+      "Developer: Godrej Properties",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "dlf-one-midtown",
@@ -379,7 +643,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "DLF",
     "price": "₹5.37 - 9.39 Cr",
-    "config": "2, 3 & 4 BHK Luxury Apartments"
+    "config": "2, 3 & 4 BHK Luxury Apartments",
+    "displayCorridor": "Delhi",
+    "overview": "DLF One Midtown by DLF is a curated residential offering situated at Patel Nagar, West Delhi, Delhi. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Delhi.",
+    "highlights": [
+      "Configuration: 2, 3 & 4 BHK Luxury Apartments",
+      "Corridor: Delhi",
+      "Developer: DLF",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "omaxe-state-dwarka",
@@ -389,7 +661,15 @@ const PROJECTS = [
     "type": "Commercial",
     "developer": "Omaxe",
     "price": "₹0.40 - 50.00 Cr",
-    "config": "Retail, Sports & Hospitality Hub"
+    "config": "Retail, Sports & Hospitality Hub",
+    "displayCorridor": "Delhi",
+    "overview": "Omaxe State Dwarka by Omaxe is a curated commercial offering situated at Sector 19B, Dwarka, Delhi. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Delhi.",
+    "highlights": [
+      "Configuration: Retail, Sports & Hospitality Hub",
+      "Corridor: Delhi",
+      "Developer: Omaxe",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "eldeco-camelot",
@@ -399,7 +679,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Eldeco",
     "price": "₹7.33 - 9.54 Cr",
-    "config": "3 & 4 BHK Luxury Apartments"
+    "config": "3 & 4 BHK Luxury Apartments",
+    "displayCorridor": "Delhi",
+    "overview": "Eldeco Camelot by Eldeco is a curated residential offering situated at Sector 17, Dwarka, Delhi. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Delhi.",
+    "highlights": [
+      "Configuration: 3 & 4 BHK Luxury Apartments",
+      "Corridor: Delhi",
+      "Developer: Eldeco",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "golf-island",
@@ -409,7 +697,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Golf Island",
     "price": "₹6.00 - 7.17 Cr",
-    "config": "4 BHK Luxury Apartments"
+    "config": "4 BHK Luxury Apartments",
+    "displayCorridor": "Delhi",
+    "overview": "Golf Island by Golf Island is a curated residential offering situated at Sector 19B, Dwarka, New Delhi, Delhi. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Delhi.",
+    "highlights": [
+      "Configuration: 4 BHK Luxury Apartments",
+      "Corridor: Delhi",
+      "Developer: Golf Island",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "unity-the-amaryllis",
@@ -419,7 +715,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Unity Group",
     "price": "₹7.61 - 13.20 Cr",
-    "config": "2, 3, 4 & 5 BHK Apartments"
+    "config": "2, 3, 4 & 5 BHK Apartments",
+    "displayCorridor": "Delhi",
+    "overview": "Unity The Amaryllis by Unity Group is a curated residential offering situated at Karol Bagh, Central Delhi, Delhi. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Delhi.",
+    "highlights": [
+      "Configuration: 2, 3, 4 & 5 BHK Apartments",
+      "Corridor: Delhi",
+      "Developer: Unity Group",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "risland-sky-mansion",
@@ -429,7 +733,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Risland",
     "price": "₹6.02 - 20.59 Cr",
-    "config": "3 & 4 BHK Sky Mansions"
+    "config": "3 & 4 BHK Sky Mansions",
+    "displayCorridor": "Delhi",
+    "overview": "Risland Sky Mansion by Risland is a curated residential offering situated at Chattarpur, South Delhi, Delhi. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Delhi.",
+    "highlights": [
+      "Configuration: 3 & 4 BHK Sky Mansions",
+      "Corridor: Delhi",
+      "Developer: Risland",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "tarc-tripundra",
@@ -439,7 +751,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "TARC",
     "price": "₹5.32 - 7.73 Cr",
-    "config": "3 & 4 BHK Luxury Apartments"
+    "config": "3 & 4 BHK Luxury Apartments",
+    "displayCorridor": "Delhi",
+    "overview": "TARC Tripundra by TARC is a curated residential offering situated at Main Bijwasan Road, South Delhi, Delhi. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Delhi.",
+    "highlights": [
+      "Configuration: 3 & 4 BHK Luxury Apartments",
+      "Corridor: Delhi",
+      "Developer: TARC",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "leela-sky-villas",
@@ -449,7 +769,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Raheja Developers",
     "price": "₹5.76 - 7.20 Cr",
-    "config": "3, 4 & 5 BHK Branded Sky Villas"
+    "config": "3, 4 & 5 BHK Branded Sky Villas",
+    "displayCorridor": "Delhi",
+    "overview": "Leela Sky Villas by Raheja Developers is a curated residential offering situated at Patel Nagar, West Delhi, Delhi. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Delhi.",
+    "highlights": [
+      "Configuration: 3, 4 & 5 BHK Branded Sky Villas",
+      "Corridor: Delhi",
+      "Developer: Raheja Developers",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "elevate-homes-delhi",
@@ -459,7 +787,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Elevate Homes",
     "price": "₹8.40 - 10.80 Cr",
-    "config": "Luxury Residences"
+    "config": "Luxury Residences",
+    "displayCorridor": "Delhi",
+    "overview": "Elevate Homes Delhi by Elevate Homes is a curated residential offering situated at Kamla Nagar, North Delhi, Delhi. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Delhi.",
+    "highlights": [
+      "Configuration: Luxury Residences",
+      "Corridor: Delhi",
+      "Developer: Elevate Homes",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "omaxe-chowk",
@@ -469,7 +805,15 @@ const PROJECTS = [
     "type": "Commercial",
     "developer": "Omaxe",
     "price": "₹0.50 - 2.44 Cr",
-    "config": "Retail Shops & Food Court"
+    "config": "Retail Shops & Food Court",
+    "displayCorridor": "Delhi",
+    "overview": "Omaxe Chowk by Omaxe is a curated commercial offering situated at Chandni Chowk, Old Delhi, Delhi. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Delhi.",
+    "highlights": [
+      "Configuration: Retail Shops & Food Court",
+      "Corridor: Delhi",
+      "Developer: Omaxe",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "omaxe-karol-bagh",
@@ -479,7 +823,15 @@ const PROJECTS = [
     "type": "Commercial",
     "developer": "Omaxe",
     "price": "₹0.50 - 5.10 Cr",
-    "config": "Commercial & Retail Spaces"
+    "config": "Commercial & Retail Spaces",
+    "displayCorridor": "Delhi",
+    "overview": "Omaxe Karol Bagh by Omaxe is a curated commercial offering situated at Karol Bagh, Central Delhi, Delhi. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Delhi.",
+    "highlights": [
+      "Configuration: Commercial & Retail Spaces",
+      "Corridor: Delhi",
+      "Developer: Omaxe",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "galaxy-group-novelty-street",
@@ -489,7 +841,15 @@ const PROJECTS = [
     "type": "Commercial",
     "developer": "Galaxy Group",
     "price": "₹1.47 - 2.48 Cr",
-    "config": "Retail Spaces"
+    "config": "Retail Spaces",
+    "displayCorridor": "Delhi",
+    "overview": "Galaxy Group Novelty Street by Galaxy Group is a curated commercial offering situated at Chandni Chowk, Old Delhi, Delhi. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Delhi.",
+    "highlights": [
+      "Configuration: Retail Spaces",
+      "Corridor: Delhi",
+      "Developer: Galaxy Group",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "shahrukhz-residences-by-danube",
@@ -499,7 +859,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Danube Properties",
     "price": "₹4.30 - 20.46 Cr",
-    "config": "Luxury Waterfront Residences"
+    "config": "Luxury Waterfront Residences",
+    "displayCorridor": "Dubai, UAE",
+    "overview": "Shahrukhz Residences by Danube by Danube Properties is a curated residential offering situated at Dubai Maritime City, Dubai, UAE. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dubai, UAE.",
+    "highlights": [
+      "Configuration: Luxury Waterfront Residences",
+      "Corridor: Dubai, UAE",
+      "Developer: Danube Properties",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "danube-diamondz",
@@ -509,7 +877,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Danube Properties",
     "price": "Price on Request",
-    "config": "Studio, 1, 2, 3 & 4 BHK"
+    "config": "Studio, 1, 2, 3 & 4 BHK",
+    "displayCorridor": "Dubai, UAE",
+    "overview": "Danube Diamondz by Danube Properties is a curated residential offering situated at Jumeirah Lake Towers (JLT), Dubai, UAE. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dubai, UAE.",
+    "highlights": [
+      "Configuration: Studio, 1, 2, 3 & 4 BHK",
+      "Corridor: Dubai, UAE",
+      "Developer: Danube Properties",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "danube-bayz-101",
@@ -519,7 +895,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Danube Properties",
     "price": "Price on Request",
-    "config": "Studio, 1, 2, 3 & 4 BHK"
+    "config": "Studio, 1, 2, 3 & 4 BHK",
+    "displayCorridor": "Dubai, UAE",
+    "overview": "Danube Bayz 101 by Danube Properties is a curated residential offering situated at Business Bay, Dubai, UAE. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dubai, UAE.",
+    "highlights": [
+      "Configuration: Studio, 1, 2, 3 & 4 BHK",
+      "Corridor: Dubai, UAE",
+      "Developer: Danube Properties",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "emaar-creek-waters",
@@ -529,7 +913,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Emaar Properties",
     "price": "Price on Request",
-    "config": "1, 2, 3 & 4 BHK Waterfront"
+    "config": "1, 2, 3 & 4 BHK Waterfront",
+    "displayCorridor": "Dubai, UAE",
+    "overview": "Emaar Creek Waters by Emaar Properties is a curated residential offering situated at Dubai Creek Harbour, Dubai, UAE. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dubai, UAE.",
+    "highlights": [
+      "Configuration: 1, 2, 3 & 4 BHK Waterfront",
+      "Corridor: Dubai, UAE",
+      "Developer: Emaar Properties",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "emaar-greenway",
@@ -539,7 +931,15 @@ const PROJECTS = [
     "type": "Villa",
     "developer": "Emaar Properties",
     "price": "Price on Request",
-    "config": "3 & 4 BHK Townhouses"
+    "config": "3 & 4 BHK Townhouses",
+    "displayCorridor": "Dubai, UAE",
+    "overview": "Emaar Greenway by Emaar Properties is a curated villa offering situated at Emaar South, Dubai, UAE. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dubai, UAE.",
+    "highlights": [
+      "Configuration: 3 & 4 BHK Townhouses",
+      "Corridor: Dubai, UAE",
+      "Developer: Emaar Properties",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "sobha-one",
@@ -549,7 +949,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Sobha Realty",
     "price": "Price on Request",
-    "config": "1, 2, 3 & 4 BHK Golf-View"
+    "config": "1, 2, 3 & 4 BHK Golf-View",
+    "displayCorridor": "Dubai, UAE",
+    "overview": "Sobha One by Sobha Realty is a curated residential offering situated at Ras Al Khor, Dubai, UAE. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dubai, UAE.",
+    "highlights": [
+      "Configuration: 1, 2, 3 & 4 BHK Golf-View",
+      "Corridor: Dubai, UAE",
+      "Developer: Sobha Realty",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "sobha-reserve",
@@ -559,7 +967,15 @@ const PROJECTS = [
     "type": "Villa",
     "developer": "Sobha Realty",
     "price": "Price on Request",
-    "config": "4 & 5 BHK Signature Villas"
+    "config": "4 & 5 BHK Signature Villas",
+    "displayCorridor": "Dubai, UAE",
+    "overview": "Sobha Reserve by Sobha Realty is a curated villa offering situated at Wadi Al Safa 2, Dubailand, Dubai, UAE. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dubai, UAE.",
+    "highlights": [
+      "Configuration: 4 & 5 BHK Signature Villas",
+      "Corridor: Dubai, UAE",
+      "Developer: Sobha Realty",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "damac-bay-by-cavalli",
@@ -569,7 +985,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "DAMAC Properties",
     "price": "Price on Request",
-    "config": "1, 2, 3, 4 & 5 BHK Seafront"
+    "config": "1, 2, 3, 4 & 5 BHK Seafront",
+    "displayCorridor": "Dubai, UAE",
+    "overview": "DAMAC Bay by Cavalli by DAMAC Properties is a curated residential offering situated at Dubai Harbour, Dubai, UAE. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dubai, UAE.",
+    "highlights": [
+      "Configuration: 1, 2, 3, 4 & 5 BHK Seafront",
+      "Corridor: Dubai, UAE",
+      "Developer: DAMAC Properties",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "damac-lagoons",
@@ -579,7 +1003,15 @@ const PROJECTS = [
     "type": "Villa",
     "developer": "DAMAC Properties",
     "price": "Price on Request",
-    "config": "4 & 5 BHK Waterfront Villas"
+    "config": "4 & 5 BHK Waterfront Villas",
+    "displayCorridor": "Dubai, UAE",
+    "overview": "DAMAC Lagoons by DAMAC Properties is a curated villa offering situated at Dubailand, Dubai, UAE. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dubai, UAE.",
+    "highlights": [
+      "Configuration: 4 & 5 BHK Waterfront Villas",
+      "Corridor: Dubai, UAE",
+      "Developer: DAMAC Properties",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   },
   {
     "slug": "binghatti-mercedes-benz-places",
@@ -589,7 +1021,15 @@ const PROJECTS = [
     "type": "Residential",
     "developer": "Binghatti",
     "price": "Price on Request",
-    "config": "2, 3 & 4 BHK Branded Suites"
+    "config": "2, 3 & 4 BHK Branded Suites",
+    "displayCorridor": "Dubai, UAE",
+    "overview": "Binghatti Mercedes-Benz Places by Binghatti is a curated residential offering situated at Downtown Dubai, Dubai, UAE. Represented directly by Property Guys Estate for end-users and discerning investors seeking prime positioning along Dubai, UAE.",
+    "highlights": [
+      "Configuration: 2, 3 & 4 BHK Branded Suites",
+      "Corridor: Dubai, UAE",
+      "Developer: Binghatti",
+      "Direct walkthrough & floor-plan consultation via Property Guys Estate"
+    ]
   }
 ];
 

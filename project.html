@@ -4,68 +4,212 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Project Details | Property Guys Estate</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
   <style>
-    :root { --navy: #0f172a; --gold: #c49a35; --bg: #f8fafc; --border: #e2e8f0; --muted: #64748b; }
+    :root {
+      --navy: #0f172a;
+      --obsidian: #070b14;
+      --gold: #c49a35;
+      --gold-light: #e2bd63;
+      --gold-dark: #9c761f;
+      --bg: #f8fafc;
+      --border: #e2e8f0;
+      --muted: #64748b;
+      --wa: #168c4a;
+      --yt: #dc2626;
+    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--navy); }
-    .topbar { background: var(--navy); color: #fff; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
-    .topbar a { color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; }
-    .wrap { max-width: 980px; margin: 32px auto; padding: 0 20px; }
-    .panel { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 28px; box-shadow: 0 8px 24px rgba(15,23,42,0.06); }
-    h1 { font-family: 'Playfair Display', serif; font-size: 30px; margin: 8px 0; }
-    .kicker { color: var(--gold); font-size: 12px; font-weight: 700; text-transform: uppercase; }
-    .meta { color: #475569; font-size: 15px; margin-bottom: 18px; }
-    .spec-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 18px 0; }
-    .spec-box { background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
-    .spec-label { font-size: 11px; text-transform: uppercase; color: var(--muted); font-weight: 700; }
-    .spec-val { font-size: 14px; font-weight: 600; margin-top: 3px; }
-    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
-    .btn { padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; }
-    .btn-wa { background: #22c55e; color: #fff; }
-    .btn-video { background: #dc2626; color: #fff; }
-    .note { margin-top: 18px; font-size: 12px; color: var(--muted); }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: #1e293b; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    button { font-family: inherit; cursor: pointer; }
+
+    header {
+      background: rgba(15, 23, 42, 0.97); color: #fff; padding: 13px 24px;
+      display: flex; justify-content: space-between; align-items: center;
+      position: sticky; top: 0; z-index: 1000; border-bottom: 1px solid rgba(196, 154, 53, 0.35);
+      gap: 12px; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .logo-badge {
+      width: 42px; height: 42px; border-radius: 9px;
+      background: linear-gradient(145deg, #1b160c, #33270f); border: 1.5px solid var(--gold);
+      display: flex; align-items: center; justify-content: center; font-family: Georgia, serif;
+      font-weight: 700; color: var(--gold-light); font-size: 13px;
+    }
+    .brand-text h1 { font-family: Georgia, serif; font-size: 18px; line-height: 1.15; }
+    .brand-text span { font-size: 10px; letter-spacing: 1.8px; text-transform: uppercase; color: var(--gold-light); font-weight: 700; }
+    .nav-links { display: flex; align-items: center; gap: 18px; font-size: 14px; font-weight: 600; flex-wrap: wrap; }
+    .nav-links a { color: #e2e8f0; }
+    .nav-links a:hover { color: var(--gold-light); }
+    .phone-btn {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold)); color: #111 !important;
+      padding: 8px 15px; border-radius: 8px; font-weight: 700; display: inline-flex; align-items: center; gap: 7px;
+    }
+
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 64px; }
+    .back-link {
+      display: inline-flex; align-items: center; gap: 8px; margin-bottom: 18px;
+      color: #7c5b11; font-weight: 700; font-size: 14px;
+      background: #faf7ef; border: 1px solid #e6dbc0; padding: 9px 16px; border-radius: 8px;
+    }
+
+    .detail-banner {
+      background: linear-gradient(135deg, #070b14 0%, #0f172a 65%, #241c0d 100%);
+      border-radius: 16px; padding: 28px 32px; color: #fff;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.16);
+    }
+    .detail-banner h1 { font-family: Georgia, serif; font-size: clamp(28px, 4vw, 42px); line-height: 1.15; margin-bottom: 8px; }
+    .detail-loc { color: #e2e8f0; font-size: 15px; display: flex; align-items: center; gap: 7px; }
+    .detail-loc i { color: var(--gold-light); }
+
+    .detail-grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 28px; margin-top: 28px; align-items: start; }
+    .overview-heading { font-family: Georgia, serif; font-size: 30px; color: var(--navy); margin-bottom: 10px; }
+    .overview-text { color: #334155; font-size: 16px; line-height: 1.65; margin-bottom: 20px; }
+
+    .spec-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .spec-box {
+      background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px 18px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    }
+    .spec-label { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.9px; color: var(--muted); font-weight: 700; margin-bottom: 5px; }
+    .spec-val { font-size: 16px; font-weight: 700; color: var(--navy); }
+
+    .highlights-card {
+      margin-top: 20px; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px 20px;
+    }
+    .highlights-card h3 { font-family: Georgia, serif; font-size: 18px; color: var(--navy); margin-bottom: 10px; }
+    .highlights-card ul { list-style: none; display: grid; gap: 8px; font-size: 14px; color: #334155; }
+    .highlights-card li::before { content: "\2713"; color: #7c5b11; font-weight: 800; margin-right: 8px; }
+
+    .yt-card {
+      display: block; position: relative; border-radius: 14px; overflow: hidden;
+      border: 1px solid #d6c598; box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
+      margin-top: 22px; background: var(--navy);
+    }
+    .yt-card img { width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: cover; }
+    .yt-overlay { position: absolute; inset: 0; background: rgba(9, 14, 26, 0.32); display: flex; align-items: center; justify-content: center; }
+    .yt-pill { background: var(--yt); color: #fff; width: 64px; height: 44px; border-radius: 11px; display: flex; align-items: center; justify-content: center; font-size: 20px; }
+    .yt-caption { padding: 13px 18px; background: var(--navy); color: #fff; font-size: 14px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; }
+    .yt-caption span { color: var(--gold-light); }
+
+    .side-card {
+      background: #0b1120; color: #fff; border-radius: 16px; padding: 26px;
+      border: 1.5px solid rgba(212, 175, 55, 0.55); position: sticky; top: 88px;
+      box-shadow: 0 16px 36px rgba(7, 11, 20, 0.2);
+    }
+    .side-label { font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--gold-light); font-weight: 700; }
+    .side-price { font-family: Georgia, serif; font-size: 32px; font-weight: 700; color: #fff; margin: 6px 0 18px; }
+    .side-card input {
+      width: 100%; padding: 13px 15px; border-radius: 9px; border: none;
+      margin-bottom: 12px; font-size: 14px; background: #fff; color: #0f172a; outline: none;
+    }
+    .btn-gold {
+      width: 100%; background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #111; border: none; padding: 13px; border-radius: 9px; font-weight: 700; font-size: 14px; margin-bottom: 11px;
+    }
+    .btn-wa {
+      width: 100%; background: var(--wa); color: #fff; padding: 13px; border-radius: 9px;
+      font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 11px;
+    }
+    .btn-call {
+      width: 100%; background: rgba(255,255,255,0.08); color: #fff; border: 1px solid rgba(255,255,255,0.22);
+      padding: 12px; border-radius: 9px; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; gap: 8px;
+    }
+
+    @media (max-width: 960px) { .detail-grid { grid-template-columns: 1fr; } .side-card { position: static; } }
+    @media (max-width: 640px) { .spec-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
-  <div class="topbar">
-    <a href="index.html">&larr; Back to Property Guys Estate</a>
-    <a href="https://wa.me/919518208840" target="_blank" rel="noopener">+91 95182 08840</a>
-  </div>
-  <div class="wrap"><div class="panel" id="detailRoot">Loading project...</div></div>
+  <header>
+    <a href="index.html" class="brand">
+      <div class="logo-badge">PGE</div>
+      <div class="brand-text"><h1>Property Guys Estate</h1><span>Gurugram &bull; Delhi &bull; Dubai</span></div>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#founders-choice">Founder's Choice</a>
+      <a href="index.html#projects">Properties</a>
+      <a href="tel:+919518208840" class="phone-btn"><i class="fa-solid fa-phone"></i> +91 95182 08840</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <a href="index.html#projects" class="back-link">&larr; Back to All Properties</a>
+    <div id="detailRoot">Loading project details...</div>
+  </main>
+
   <script src="projects.js"></script>
   <script>
     const slug = new URLSearchParams(window.location.search).get("slug");
     const p = PROJECTS.find(x => x.slug === slug) || PROJECTS[0];
-    const isFC = FOUNDERS_CHOICE_SLUGS.includes(p.slug);
+    const dispCorridor = p.displayCorridor || (p.corridor === "Dubai" ? "Dubai, UAE" : (p.corridor === "Delhi NCR" ? "Delhi" : p.corridor));
     const videoHref = PROJECT_VIDEOS[p.slug] || SOCIAL_LINKS.youtube;
     const videoId = getYouTubeId(PROJECT_VIDEOS[p.slug] || "");
+    const highlights = Array.isArray(p.highlights) && p.highlights.length ? p.highlights : [
+      `Configuration: ${p.config}`,
+      `Corridor: ${dispCorridor}`,
+      `Developer: ${p.developer}`
+    ];
+
     const videoCardHtml = videoId ? `
-      <a href="${videoHref}" target="_blank" rel="noopener" style="display:block;position:relative;border-radius:12px;overflow:hidden;border:1px solid #e2e8f0;margin-top:20px;text-decoration:none;">
-        <img src="https://img.youtube.com/vi/${videoId}/hqdefault.jpg" alt="Watch ${p.name}" style="width:100%;display:block;aspect-ratio:16/9;object-fit:cover;" />
-        <div style="position:absolute;inset:0;background:rgba(15,23,42,0.32);display:flex;align-items:center;justify-content:center;">
-          <span style="background:#dc2626;color:#fff;width:62px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;">&#9658;</span>
-        </div>
-        <div style="padding:12px 16px;background:#0f172a;color:#fff;font-size:14px;font-weight:600;">Watch Full Walkthrough on YouTube &rarr;</div>
+      <a href="${videoHref}" target="_blank" rel="noopener" class="yt-card">
+        <img src="https://img.youtube.com/vi/${videoId}/hqdefault.jpg" alt="Watch ${p.name} Walkthrough" />
+        <div class="yt-overlay"><span class="yt-pill">&#9658;</span></div>
+        <div class="yt-caption"><strong>Watch Full Walkthrough on YouTube</strong><span>Play Tour &rarr;</span></div>
       </a>
     ` : "";
+
+    document.title = `${p.name} | Property Guys Estate`;
     document.getElementById("detailRoot").innerHTML = `
-      <div class="kicker">${p.corridor} · ${p.type} · ${p.developer}${isFC ? " · Founder's Choice" : ""}</div>
-      <h1>${p.name}</h1>
-      <div class="meta">${p.location}</div>
-      <div class="spec-grid">
-        <div class="spec-box"><div class="spec-label">Configuration</div><div class="spec-val">${p.config}</div></div>
-        <div class="spec-box"><div class="spec-label">Indicative Price</div><div class="spec-val">${p.price}</div></div>
-        <div class="spec-box"><div class="spec-label">Developer</div><div class="spec-val">${p.developer}</div></div>
-        <div class="spec-box"><div class="spec-label">Corridor</div><div class="spec-val">${p.corridor}</div></div>
+      <div class="detail-banner">
+        <h1>${p.name}</h1>
+        <div class="detail-loc"><i class="fa-solid fa-location-dot"></i> ${p.location}</div>
       </div>
-      ${videoCardHtml}
-      <div class="cta-row">
-        <a href="https://wa.me/919518208840?text=${encodeURIComponent("Hi Harsh, I am interested in " + p.name)}" target="_blank" rel="noopener" class="btn btn-wa">WhatsApp +91 95182 08840</a>
-        <a href="${videoHref}" target="_blank" rel="noopener" class="btn btn-video">${videoId ? "Open on YouTube" : "Browse YouTube Channel"}</a>
+
+      <div class="detail-grid">
+        <div>
+          <h2 class="overview-heading">Project Overview</h2>
+          <p class="overview-text">${p.overview || `${p.name} by <strong>${p.developer}</strong> is a curated ${p.type.toLowerCase()} offering situated at ${p.location}. Represented directly by <strong>Property Guys Estate</strong> for end-users and discerning investors seeking prime positioning along ${dispCorridor}.`}</p>
+
+          <div class="spec-grid">
+            <div class="spec-box"><span class="spec-label">Location</span><strong class="spec-val">${p.location}</strong></div>
+            <div class="spec-box"><span class="spec-label">Corridor</span><strong class="spec-val">${dispCorridor}</strong></div>
+            <div class="spec-box"><span class="spec-label">Property Type</span><strong class="spec-val">${p.type}</strong></div>
+            <div class="spec-box"><span class="spec-label">Developer</span><strong class="spec-val">${p.developer}</strong></div>
+            <div class="spec-box"><span class="spec-label">Starting Price</span><strong class="spec-val">${p.price}</strong></div>
+            <div class="spec-box"><span class="spec-label">Configuration</span><strong class="spec-val">${p.config}</strong></div>
+          </div>
+
+          <div class="highlights-card">
+            <h3>Key Highlights</h3>
+            <ul>${highlights.map(h => `<li>${h}</li>`).join("")}</ul>
+          </div>
+
+          ${videoCardHtml}
+        </div>
+
+        <aside class="side-card">
+          <div class="side-label">Starting Price</div>
+          <div class="side-price">${p.price}</div>
+          <form id="detailForm">
+            <input type="text" id="inqName" placeholder="Your Name" required />
+            <input type="tel" id="inqPhone" placeholder="Mobile / WhatsApp Number" required />
+            <button type="submit" class="btn-gold">Request Brochure &amp; Price List</button>
+          </form>
+          <a href="https://wa.me/919518208840?text=${encodeURIComponent(`Hi Property Guys Estate, please share full details for ${p.name} (${p.location}).`)}" target="_blank" rel="noopener" class="btn-wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp +91 95182 08840</a>
+          <a href="tel:+919518208840" class="btn-call"><i class="fa-solid fa-phone"></i> Call +91 95182 08840</a>
+        </aside>
       </div>
-      <div class="note">Advisory by Property Guys Estate (Legal Entity: The Green Realty). Verify statutory RERA details before booking.</div>
     `;
+
+    document.getElementById("detailForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const n = document.getElementById("inqName").value.trim();
+      const ph = document.getElementById("inqPhone").value.trim();
+      window.open(`https://wa.me/919518208840?text=${encodeURIComponent(`Hi Property Guys Estate, my name is ${n} (${ph}). Please share brochure & price list for ${p.name}.`)}`, "_blank");
+    });
   </script>
   <script type="text/javascript" src="https://d3mkw6s8thqya7.cloudfront.net/integration-plugin.js" id="aisensy-wa-widget" widget-id="aabma0"></script>
 </body>
