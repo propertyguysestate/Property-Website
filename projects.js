@@ -1,4 +1,4 @@
-// Property Guys Estate - Complete Data & Config (No JMS, Terrace removed from Adani Sec 65)
+// Property Guys Estate - Merged Final Data (55 Projects: 29 Gurugram + 16 Delhi NCR + 10 Dubai, Zero JMS, 125 Long Videos)
 const SOCIAL_LINKS = {
   youtube: "https://www.youtube.com/@propertyguysgurgaon",
   instagram: "https://www.instagram.com/propertyguysgurgaon/",
@@ -230,10 +230,369 @@ const PROJECTS = [
     "developer": "Central Park",
     "price": "Price on Request",
     "config": "7-Star Suites & Residences"
+  },
+  {
+    "slug": "ats-grandstand-99a",
+    "name": "ATS Grandstand 99A",
+    "location": "Sector 99A, Gurugram",
+    "corridor": "Dwarka Expressway",
+    "type": "Residential",
+    "developer": "ATS Group",
+    "price": "₹2.82 Cr* Onwards",
+    "config": "3 & 4 BHK Apartments"
+  },
+  {
+    "slug": "signature-global-titanium-spr-71",
+    "name": "Signature Global Titanium SPR 71",
+    "location": "Sector 71, SPR Road, Gurugram",
+    "corridor": "SPR Road",
+    "type": "Residential",
+    "developer": "Signature Global",
+    "price": "₹5.4 Cr Onwards",
+    "config": "3.5 & 4.5 BHK Apartments"
+  },
+  {
+    "slug": "dlf-privana-north",
+    "name": "DLF Privana North",
+    "location": "Sector 76, SPR Road, Gurugram",
+    "corridor": "SPR Road",
+    "type": "Residential",
+    "developer": "DLF",
+    "price": "₹9.35 - 25.00 Cr",
+    "config": "4 BHK & Penthouse Residences"
+  },
+  {
+    "slug": "m3m-route65",
+    "name": "M3M Route65",
+    "location": "Sector 65, Gurugram",
+    "corridor": "Golf Course Extension",
+    "type": "Commercial",
+    "developer": "M3M India",
+    "price": "₹50 Lakh Onwards",
+    "config": "High-Street Retail & F&B"
+  },
+  {
+    "slug": "central-park-the-selene",
+    "name": "Central Park The Selene",
+    "location": "Sector 33, Sohna Road",
+    "corridor": "Sohna Road",
+    "type": "Residential",
+    "developer": "Central Park",
+    "price": "₹2.5 Cr Onwards",
+    "config": "Luxury Residences"
+  },
+  {
+    "slug": "godrej-aristocrat",
+    "name": "Godrej Aristocrat",
+    "location": "Sector 49, Sohna Road, Gurugram",
+    "corridor": "Sohna Road",
+    "type": "Residential",
+    "developer": "Godrej Properties",
+    "price": "₹5.23 - 8.05 Cr",
+    "config": "3 & 4 BHK Forest-Themed Homes"
+  },
+  {
+    "slug": "emaar-serenity-hills",
+    "name": "Emaar Serenity Hills",
+    "location": "Sector 86, New Gurgaon, Gurugram",
+    "corridor": "New Gurgaon",
+    "type": "Residential",
+    "developer": "Emaar India",
+    "price": "₹2.99 Cr Onwards",
+    "config": "3 & 4 BHK Apartments"
+  },
+  {
+    "slug": "m3m-mansion",
+    "name": "M3M Mansion",
+    "location": "Sector 113, Dwarka Expressway, Gurugram",
+    "corridor": "Dwarka Expressway",
+    "type": "Residential",
+    "developer": "M3M India",
+    "price": "₹6.50 Cr* Onwards",
+    "config": "3.5, 4.5 & 5 BHK Apartments"
+  },
+  {
+    "slug": "smartworld-the-edition",
+    "name": "Smartworld The Edition",
+    "location": "Sector 66, Gurugram",
+    "corridor": "Golf Course Extension",
+    "type": "Residential",
+    "developer": "Smartworld Developers",
+    "price": "₹6.5 Cr Onwards",
+    "config": "3.5 & 4.5 BHK Apartments"
+  },
+  {
+    "slug": "dlf-the-camellias",
+    "name": "DLF The Camellias",
+    "location": "Sector 42, Golf Course Road, Gurugram",
+    "corridor": "Golf Course Road",
+    "type": "Residential",
+    "developer": "DLF",
+    "price": "₹45.00 - 95.00 Cr",
+    "config": "4, 5 & 6 BHK Super-Luxury"
+  },
+  {
+    "slug": "kreeva-swaranaya",
+    "name": "Kreeva Swaranaya",
+    "location": "New Friends Colony, South Delhi, Delhi",
+    "corridor": "Delhi NCR",
+    "type": "Residential",
+    "developer": "Kreeva",
+    "price": "₹15.54 - 21.42 Cr",
+    "config": "Luxury Residences"
+  },
+  {
+    "slug": "godrej-connaught-one",
+    "name": "Godrej Connaught One",
+    "location": "Connaught Place, New Delhi, Delhi",
+    "corridor": "Delhi NCR",
+    "type": "Residential",
+    "developer": "Godrej Properties",
+    "price": "₹33.17 - 37.16 Cr",
+    "config": "Ultra-Luxury Residences"
+  },
+  {
+    "slug": "godrej-south-estate",
+    "name": "Godrej South Estate",
+    "location": "Okhla, South East Delhi, Delhi",
+    "corridor": "Delhi NCR",
+    "type": "Residential",
+    "developer": "Godrej Properties",
+    "price": "₹5.51 - 10.30 Cr",
+    "config": "2, 3 & 4 BHK Luxury Apartments"
+  },
+  {
+    "slug": "godrej-ashok-vihar",
+    "name": "Godrej Ashok Vihar",
+    "location": "Ashok Vihar, North West Delhi, Delhi",
+    "corridor": "Delhi NCR",
+    "type": "Residential",
+    "developer": "Godrej Properties",
+    "price": "Price on Request",
+    "config": "Luxury Apartments"
+  },
+  {
+    "slug": "dlf-one-midtown",
+    "name": "DLF One Midtown",
+    "location": "Patel Nagar, West Delhi, Delhi",
+    "corridor": "Delhi NCR",
+    "type": "Residential",
+    "developer": "DLF",
+    "price": "₹5.37 - 9.39 Cr",
+    "config": "2, 3 & 4 BHK Luxury Apartments"
+  },
+  {
+    "slug": "omaxe-state-dwarka",
+    "name": "Omaxe State Dwarka",
+    "location": "Sector 19B, Dwarka, Delhi",
+    "corridor": "Delhi NCR",
+    "type": "Commercial",
+    "developer": "Omaxe",
+    "price": "₹0.40 - 50.00 Cr",
+    "config": "Retail, Sports & Hospitality Hub"
+  },
+  {
+    "slug": "eldeco-camelot",
+    "name": "Eldeco Camelot",
+    "location": "Sector 17, Dwarka, Delhi",
+    "corridor": "Delhi NCR",
+    "type": "Residential",
+    "developer": "Eldeco",
+    "price": "₹7.33 - 9.54 Cr",
+    "config": "3 & 4 BHK Luxury Apartments"
+  },
+  {
+    "slug": "golf-island",
+    "name": "Golf Island",
+    "location": "Sector 19B, Dwarka, New Delhi, Delhi",
+    "corridor": "Delhi NCR",
+    "type": "Residential",
+    "developer": "Golf Island",
+    "price": "₹6.00 - 7.17 Cr",
+    "config": "4 BHK Luxury Apartments"
+  },
+  {
+    "slug": "unity-the-amaryllis",
+    "name": "Unity The Amaryllis",
+    "location": "Karol Bagh, Central Delhi, Delhi",
+    "corridor": "Delhi NCR",
+    "type": "Residential",
+    "developer": "Unity Group",
+    "price": "₹7.61 - 13.20 Cr",
+    "config": "2, 3, 4 & 5 BHK Apartments"
+  },
+  {
+    "slug": "risland-sky-mansion",
+    "name": "Risland Sky Mansion",
+    "location": "Chattarpur, South Delhi, Delhi",
+    "corridor": "Delhi NCR",
+    "type": "Residential",
+    "developer": "Risland",
+    "price": "₹6.02 - 20.59 Cr",
+    "config": "3 & 4 BHK Sky Mansions"
+  },
+  {
+    "slug": "tarc-tripundra",
+    "name": "TARC Tripundra",
+    "location": "Main Bijwasan Road, South Delhi, Delhi",
+    "corridor": "Delhi NCR",
+    "type": "Residential",
+    "developer": "TARC",
+    "price": "₹5.32 - 7.73 Cr",
+    "config": "3 & 4 BHK Luxury Apartments"
+  },
+  {
+    "slug": "leela-sky-villas",
+    "name": "Leela Sky Villas",
+    "location": "Patel Nagar, West Delhi, Delhi",
+    "corridor": "Delhi NCR",
+    "type": "Residential",
+    "developer": "Raheja Developers",
+    "price": "₹5.76 - 7.20 Cr",
+    "config": "3, 4 & 5 BHK Branded Sky Villas"
+  },
+  {
+    "slug": "elevate-homes-delhi",
+    "name": "Elevate Homes Delhi",
+    "location": "Kamla Nagar, North Delhi, Delhi",
+    "corridor": "Delhi NCR",
+    "type": "Residential",
+    "developer": "Elevate Homes",
+    "price": "₹8.40 - 10.80 Cr",
+    "config": "Luxury Residences"
+  },
+  {
+    "slug": "omaxe-chowk",
+    "name": "Omaxe Chowk",
+    "location": "Chandni Chowk, Old Delhi, Delhi",
+    "corridor": "Delhi NCR",
+    "type": "Commercial",
+    "developer": "Omaxe",
+    "price": "₹0.50 - 2.44 Cr",
+    "config": "Retail Shops & Food Court"
+  },
+  {
+    "slug": "omaxe-karol-bagh",
+    "name": "Omaxe Karol Bagh",
+    "location": "Karol Bagh, Central Delhi, Delhi",
+    "corridor": "Delhi NCR",
+    "type": "Commercial",
+    "developer": "Omaxe",
+    "price": "₹0.50 - 5.10 Cr",
+    "config": "Commercial & Retail Spaces"
+  },
+  {
+    "slug": "galaxy-group-novelty-street",
+    "name": "Galaxy Group Novelty Street",
+    "location": "Chandni Chowk, Old Delhi, Delhi",
+    "corridor": "Delhi NCR",
+    "type": "Commercial",
+    "developer": "Galaxy Group",
+    "price": "₹1.47 - 2.48 Cr",
+    "config": "Retail Spaces"
+  },
+  {
+    "slug": "shahrukhz-residences-by-danube",
+    "name": "Shahrukhz Residences by Danube",
+    "location": "Dubai Maritime City, Dubai, UAE",
+    "corridor": "Dubai",
+    "type": "Residential",
+    "developer": "Danube Properties",
+    "price": "₹4.30 - 20.46 Cr",
+    "config": "Luxury Waterfront Residences"
+  },
+  {
+    "slug": "danube-diamondz",
+    "name": "Danube Diamondz",
+    "location": "Jumeirah Lake Towers (JLT), Dubai, UAE",
+    "corridor": "Dubai",
+    "type": "Residential",
+    "developer": "Danube Properties",
+    "price": "Price on Request",
+    "config": "Studio, 1, 2, 3 & 4 BHK"
+  },
+  {
+    "slug": "danube-bayz-101",
+    "name": "Danube Bayz 101",
+    "location": "Business Bay, Dubai, UAE",
+    "corridor": "Dubai",
+    "type": "Residential",
+    "developer": "Danube Properties",
+    "price": "Price on Request",
+    "config": "Studio, 1, 2, 3 & 4 BHK"
+  },
+  {
+    "slug": "emaar-creek-waters",
+    "name": "Emaar Creek Waters",
+    "location": "Dubai Creek Harbour, Dubai, UAE",
+    "corridor": "Dubai",
+    "type": "Residential",
+    "developer": "Emaar Properties",
+    "price": "Price on Request",
+    "config": "1, 2, 3 & 4 BHK Waterfront"
+  },
+  {
+    "slug": "emaar-greenway",
+    "name": "Emaar Greenway",
+    "location": "Emaar South, Dubai, UAE",
+    "corridor": "Dubai",
+    "type": "Villa",
+    "developer": "Emaar Properties",
+    "price": "Price on Request",
+    "config": "3 & 4 BHK Townhouses"
+  },
+  {
+    "slug": "sobha-one",
+    "name": "Sobha One",
+    "location": "Ras Al Khor, Dubai, UAE",
+    "corridor": "Dubai",
+    "type": "Residential",
+    "developer": "Sobha Realty",
+    "price": "Price on Request",
+    "config": "1, 2, 3 & 4 BHK Golf-View"
+  },
+  {
+    "slug": "sobha-reserve",
+    "name": "Sobha Reserve",
+    "location": "Wadi Al Safa 2, Dubailand, Dubai, UAE",
+    "corridor": "Dubai",
+    "type": "Villa",
+    "developer": "Sobha Realty",
+    "price": "Price on Request",
+    "config": "4 & 5 BHK Signature Villas"
+  },
+  {
+    "slug": "damac-bay-by-cavalli",
+    "name": "DAMAC Bay by Cavalli",
+    "location": "Dubai Harbour, Dubai, UAE",
+    "corridor": "Dubai",
+    "type": "Residential",
+    "developer": "DAMAC Properties",
+    "price": "Price on Request",
+    "config": "1, 2, 3, 4 & 5 BHK Seafront"
+  },
+  {
+    "slug": "damac-lagoons",
+    "name": "DAMAC Lagoons",
+    "location": "Dubailand, Dubai, UAE",
+    "corridor": "Dubai",
+    "type": "Villa",
+    "developer": "DAMAC Properties",
+    "price": "Price on Request",
+    "config": "4 & 5 BHK Waterfront Villas"
+  },
+  {
+    "slug": "binghatti-mercedes-benz-places",
+    "name": "Binghatti Mercedes-Benz Places",
+    "location": "Downtown Dubai, Dubai, UAE",
+    "corridor": "Dubai",
+    "type": "Residential",
+    "developer": "Binghatti",
+    "price": "Price on Request",
+    "config": "2, 3 & 4 BHK Branded Suites"
   }
 ];
 
-// Embedded fallback of all 125 verified long-form videos (>120s, JMS excluded) from Table data.csv
 const EMBEDDED_VIDEO_TOURS = [
   {
     "slug": "park-facing-4bhk-lounge-in-a-gated-township-elite-floors-at-",
