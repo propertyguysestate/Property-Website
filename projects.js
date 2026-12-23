@@ -1,4 +1,4 @@
-// Property Guys Estate - Merged Final Data (55 Projects: 29 Gurugram + 16 Delhi NCR + 10 Dubai, Zero JMS, 125 Long Videos)
+// Property Guys Estate - Finalized Merged Data (Zero JMS, 125 Long-Form Video Tours, Complete Pricing)
 const SOCIAL_LINKS = {
   youtube: "https://www.youtube.com/@propertyguysgurgaon",
   instagram: "https://www.instagram.com/propertyguysgurgaon/",
@@ -13,28 +13,28 @@ const SOCIAL_LINKS = {
 
 const FOUNDERS_CHOICE_SLUGS = [
   "ats-triumph-super-villa",
+  "adani-samsara-sec-65-floor",
+  "gcr-502-sqyd-builder-floor",
   "adani-the-marq-102",
   "m3m-jacob-co-at-scda",
   "ats-sanctuary-105",
   "l-t-aravista",
   "dlf-the-virmont",
-  "pioneer-alura",
-  "adani-samsara-sec-65-floor",
-  "gcr-502-sqyd-builder-floor"
+  "pioneer-alura"
 ];
 
 const PROJECT_VIDEOS = {
   "adani-samsara-sec-65-floor": "https://www.youtube.com/watch?v=l7S0hx_F0ok",
   "gcr-502-sqyd-builder-floor": "https://www.youtube.com/watch?v=6qY7nhJZhMc",
-  "the-grove-at-sanctuary-105": "https://www.youtube.com/watch?v=HAovNU_-n84",
+  "dwarka-expressway-studio-under-1cr": "https://www.youtube.com/watch?v=HAovNU_-n84",
   "ats-sanctuary-105": "https://www.youtube.com/watch?v=Yg3bO1bvfr8",
   "ats-triumph-super-villa": "https://www.youtube.com/watch?v=webd5fJWAUc",
-  "ats-triumph-triplex-penthouse": "https://www.youtube.com/watch?v=5Oy8cdqGwuA",
+  "ats-triumph-triplex-penthouse-exotic-villa": "https://www.youtube.com/watch?v=5Oy8cdqGwuA",
   "sec-60-gated-4bhk-builder-floor": "https://www.youtube.com/watch?v=e1dfxbTWvmI",
   "gcre-418-sqyd-2-side-open-floor": "https://www.youtube.com/watch?v=ngDv_6FyOe4",
   "ganga-liv-90": "https://www.youtube.com/watch?v=yv2GMVMO5lE",
   "central-park-delphine-104": "https://www.youtube.com/watch?v=zVWwQcxsYX4",
-  "ganga-kashi-residences-89": "https://www.youtube.com/watch?v=8tExXRAYaRY",
+  "ganga-realty-sector-89": "https://www.youtube.com/watch?v=8tExXRAYaRY",
   "suncity-vatsal-valley-floors": "https://www.youtube.com/watch?v=rwXEAWGFtTE",
   "dlf-phase-2-4bhk-builder-floor": "https://www.youtube.com/watch?v=GHTL0Mb2E6k",
   "dlf-phase-2-corner-4bhk-floor": "https://www.youtube.com/watch?v=4cM4LvkOH1k"
@@ -88,8 +88,8 @@ const PROJECTS = [
     "corridor": "Dwarka Expressway",
     "type": "Residential",
     "developer": "ATS Homekraft",
-    "price": "Price on Request",
-    "config": "3.5 & 4.5 BHK Residences"
+    "price": "₹2.9 Cr Onwards",
+    "config": "3 & 4 BHK Apartments"
   },
   {
     "slug": "the-grove-at-sanctuary-105",
@@ -108,8 +108,8 @@ const PROJECTS = [
     "corridor": "Dwarka Expressway",
     "type": "Residential",
     "developer": "Adani Realty",
-    "price": "Price on Request",
-    "config": "Luxury High-Rise Residences"
+    "price": "₹3.3 Cr Onwards",
+    "config": "3 & 4 BHK Luxury Flats"
   },
   {
     "slug": "m3m-jacob-co-at-scda",
