@@ -49,8 +49,11 @@
     .card-footer { margin-top: auto; display: flex; justify-content: space-between; align-items: center; padding-top: 10px; border-top: 1px solid #f1f5f9; font-size: 13px; font-weight: 600; }
     footer { background: var(--navy); color: #cbd5e1; padding: 34px 24px; margin-top: 48px; }
     .footer-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 18px; align-items: center; }
-    .social-links { display: flex; gap: 12px; flex-wrap: wrap; }
+    .social-links { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
     .social-links a { color: #fff; font-size: 13px; font-weight: 600; border: 1px solid rgba(255,255,255,0.2); padding: 6px 12px; border-radius: 6px; }
+    .subtle-socials { display: flex; gap: 12px; align-items: center; margin-top: 10px; }
+    .subtle-socials a { color: #94a3b8; display: inline-flex; align-items: center; opacity: 0.72; transition: opacity 0.2s, color 0.2s; }
+    .subtle-socials a:hover { color: #fff; opacity: 1; }
     .wa-float { position: fixed; bottom: 20px; right: 20px; z-index: 60; background: #22c55e; color: #fff; padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 14px; }
   </style>
 </head>
@@ -123,11 +126,17 @@
       <div>
         <strong style="color:#fff;font-size:16px;">Property Guys Estate</strong>
         <div style="font-size:13px;margin-top:4px;">Gurugram, Haryana · Call/WhatsApp: +91 95182 08840</div>
+        <div class="subtle-socials">
+          <a href="https://www.instagram.com/propertyguysgurgaon/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/harshgoyal0909/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          </a>
+        </div>
       </div>
       <div class="social-links">
         <a href="https://www.youtube.com/@propertyguysgurgaon" target="_blank" rel="noopener">YouTube</a>
-        <a href="https://www.instagram.com/propertyguysgurgaon/" target="_blank" rel="noopener">Instagram (@propertyguysgurgaon)</a>
-        <a href="https://www.linkedin.com/in/harshgoyal0909/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://wa.me/919518208840" target="_blank" rel="noopener">WhatsApp</a>
       </div>
     </div>
