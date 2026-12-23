@@ -1,1107 +1,335 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Property Guys Estate | Real Estate Consultants in Gurgaon</title>
-    <meta name="description" content="Property Guys Estate offers residential, commercial and investment properties in Gurgaon and Delhi NCR.">
-    <link rel="icon" type="image/png" href="favicon.ico">
-</head>
-    <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Property Guys Estate</title>
-    <!-- Head stuff goes here -->
-</head>
-<body style="margin: 0; font-family: Arial, sans-serif;">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Property Guys Estate | Real Estate Consultants in Gurgaon | Buy, Sell & Invest</title>
+  <meta name="description" content="Property Guys Estate (The Green Realty) offers residential, commercial and investment properties across Gurgaon and Delhi NCR." />
+  <meta name="keywords" content="Property Guys Estate, Gurgaon Property, Real Estate Gurgaon, Luxury Apartments Gurgaon, Commercial Property Gurgaon, Plots Gurgaon, Dwarka Expressway" />
+  <meta property="og:title" content="Property Guys Estate" />
+  <meta property="og:description" content="Premium Real Estate Consultants in Gurgaon" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://propertyguysestate.com/" />
+  <meta property="og:site_name" content="Property Guys Estate" />
+  <link rel="icon" type="image/png" href="favicon.ico" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <style>
+    :root {
+      --navy: #0f172a;
+      --gold: #c49a35;
+      --gold-dark: #9c761f;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, Helvetica, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+    a { text-decoration: none; color: inherit; }
 
-    <!-- PASTE THE NAVIGATION HEADER RIGHT HERE -->
-    <header style="background: #0f172a; color: #ffffff; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center;">
-        <div style="font-size: 20px; font-weight: bold;">Property Guys Estate</div>
-        <nav style="display: flex; gap: 20px;">
-            <a href="index.html" style="color: #ffffff; text-decoration: none;">Home</a>
-            <a href="properties.html" style="color: #ffffff; text-decoration: none;">Properties</a>
-            <a href="about.html" style="color: #ffffff; text-decoration: none;">About Us</a>
-            <a href="contact.html" style="color: #ffffff; text-decoration: none;">Contact</a>
-        </nav>
-    </header>
+    /* Header */
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.18);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand img { height: 42px; width: 42px; object-fit: cover; border-radius: 6px; background: #fff; }
+    .brand h1 { font-size: 20px; font-weight: 700; letter-spacing: 0.3px; }
+    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 14px; font-weight: 600; }
+    .nav-links a:hover { color: var(--gold); }
+    .phone-btn {
+      background: var(--gold);
+      color: #111;
+      padding: 9px 16px;
+      border-radius: 6px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
 
-    <!-- Rest of your existing homepage content follows below -->
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #2b210e 100%);
+      color: #fff;
+      padding: 72px 20px 64px;
+      text-align: center;
+    }
+    .hero h2 { font-family: Georgia, serif; font-size: clamp(30px, 5vw, 52px); margin-bottom: 14px; }
+    .hero p { color: #cbd5e1; max-width: 680px; margin: 0 auto 28px; font-size: 17px; }
+    .search-bar {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 10px;
+      border-radius: 10px;
+      display: grid;
+      grid-template-columns: 1fr 190px 190px;
+      gap: 10px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.28);
+    }
+    .search-bar input, .search-bar select {
+      padding: 12px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 14px;
+      outline: none;
+    }
 
-</body>
-    
-    <script 
-      type="text/javascript"
-      src="https://d3mkw6s8thqya7.cloudfront.net/integration-plugin.js"
-      id="aisensy-wa-widget"
-      widget-id="aabma0"
-    >
-    </script>
-	
-</html>
-    <meta charset="UTF-8">
-   <title>Property Guys Estate | Real Estate Consultants in Gurgaon | Buy, Sell & Invest</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"
-    <meta name="description" content="Property Guys Estate is a trusted real estate consultancy in Gurgaon offering residential, commercial and investment properties across Gurgaon and Delhi NCR.">
+    /* Section */
+    .container { max-width: 1280px; margin: 0 auto; padding: 48px 20px; }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .section-head h2 { font-family: Georgia, serif; font-size: 30px; color: var(--navy); }
+    .count-badge { font-size: 14px; color: var(--muted); font-weight: 600; }
 
-<meta name="keywords" content="Property Guys Estate, Gurgaon Property, Real Estate Gurgaon, Luxury Apartments Gurgaon, Commercial Property Gurgaon, Plots Gurgaon">
+    /* Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 14px 28px rgba(15,23,42,0.12); }
+    .card-img-wrap { position: relative; height: 190px; background: #e2e8f0; overflow: hidden; }
+    .card-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(15,23,42,0.88);
+      color: #f8d477;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .card-body { padding: 16px; display: flex; flex-direction: column; flex: 1; }
+    .card-title { font-size: 18px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+    .card-loc { font-size: 13px; color: var(--muted); margin-bottom: 12px; display: flex; align-items: center; gap: 6px; }
+    .card-price { font-size: 17px; font-weight: 700; color: var(--gold-dark); margin-top: auto; margin-bottom: 14px; }
+    .card-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .btn-detail {
+      background: var(--navy);
+      color: #fff;
+      text-align: center;
+      padding: 9px 10px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .btn-wa {
+      background: #168c4a;
+      color: #fff;
+      text-align: center;
+      padding: 9px 10px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 700;
+    }
 
-<meta property="og:title" content="Property Guys Estate">
+    /* Callback */
+    .callback-box {
+      background: linear-gradient(145deg, #111827, #271f0e);
+      color: #fff;
+      padding: 44px 28px;
+      border-radius: 16px;
+      text-align: center;
+      margin-top: 20px;
+    }
+    .callback-box h2 { font-family: Georgia, serif; font-size: 28px; margin-bottom: 10px; }
+    .callback-box p { color: #cbd5e1; margin-bottom: 22px; }
+    .callback-form { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .callback-form input {
+      padding: 13px 16px;
+      border-radius: 6px;
+      border: none;
+      min-width: 220px;
+      font-size: 14px;
+    }
+    .callback-form button {
+      background: var(--gold);
+      color: #111;
+      border: none;
+      padding: 13px 26px;
+      border-radius: 6px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 14px;
+    }
 
-<meta property="og:description" content="Premium Real Estate Consultants in Gurgaon">
+    footer {
+      background: var(--navy);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 28px 20px;
+      margin-top: 48px;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+    footer a { color: #f8d477; margin: 0 8px; }
 
-<meta property="og:type" content="website">
-
-<meta property="og:url" content="https://propertyguysestate.com/">
-    <meta property="og:site_name" content="Property Guys Estate">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />"
+    @media (max-width: 768px) {
+      header { flex-wrap: wrap; gap: 12px; }
+      .nav-links { gap: 12px; font-size: 13px; }
+      .search-bar { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 <body>
 
-    <!-- Header -->
-    <header>
-        <div class="logo">
-            <img src="logo.jpeg" alt="logo">
-            <h1>Property Guys Estate</h1>
-        </div>
-        <nav>
-            <a href="tel:+919518208840">
-            <i class="fa-solid fa-phone"></i>+91 95182 08840
-        </a>
-        </nav>
-    </header>
+  <header>
+    <a href="index.html" class="brand">
+      <img src="logo.jpeg" alt="Property Guys Estate Logo" />
+      <h1>Property Guys Estate</h1>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="about.html">About Us</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:+919518208840" class="phone-btn">
+        <i class="fa-solid fa-phone"></i> +91 95182 08840
+      </a>
+    </nav>
+  </header>
 
-    <!-- Hero Section -->
-    <section>
-        <h2>Exclusive Properties <br>
-             Extraordinary Returns</h2>
+  <section class="hero">
+    <h2>Exclusive Properties.<br>Extraordinary Returns.</h2>
+    <p>Trusted RERA-registered real estate advisory by <strong>Property Guys Estate (The Green Realty)</strong> across Gurugram & Delhi NCR.</p>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search project name, sector, or builder..." />
+      <select id="locationFilter">
+        <option value="">All Locations</option>
+        <option value="Dwarka Expressway">Dwarka Expressway</option>
+        <option value="Golf Course Extension">Golf Course Extension</option>
+        <option value="SPR">SPR (Southern Peripheral Rd)</option>
+        <option value="Sohna Road">Sohna Road</option>
+        <option value="New Gurgaon">New Gurgaon</option>
+        <option value="Manesar">Manesar</option>
+      </select>
+      <select id="typeFilter">
+        <option value="">All Property Types</option>
+        <option value="Residential">Residential</option>
+        <option value="Luxury Villa">Luxury Villa</option>
+        <option value="Commercial">Commercial</option>
+        <option value="Plots">Plots / Floors</option>
+      </select>
+    </div>
+  </section>
 
+  <main class="container" id="projects">
+    <div class="section-head">
+      <h2>Featured & Trending Projects in Gurugram</h2>
+      <div class="count-badge" id="projectCount">Loading projects...</div>
+    </div>
+    <div class="projects-grid" id="projectsGrid"></div>
+
+    <section class="callback-box" id="contact">
+      <h2>Get Instant Callback</h2>
+      <p>Request the latest price list, floor plans, payment plans, and site visit booking.</p>
+      <form class="callback-form" id="callbackform">
+        <input type="text" id="leadName" placeholder="Your Name" required />
+        <input type="tel" id="leadPhone" placeholder="Phone Number" required />
+        <button type="submit">Request Callback via WhatsApp</button>
+      </form>
     </section>
+  </main>
 
-    <!-- Featured Properties -->
-    <section>
-        <h2>Featured Properties</h2>
+  <footer>
+    <p>&copy; 2026 Property Guys Estate (The Green Realty). All rights reserved.</p>
+    <p>Property Guys Estate is a registered MSME enterprise providing real estate advisory services in Gurugram & Delhi NCR.</p>
+    <p>
+      <a href="about.html">About Us</a> |
+      <a href="privacy-policy.html">Privacy Policy</a> |
+      <a href="terms.html">Terms & Conditions</a>
+    </p>
+  </footer>
 
-        <div>
-            <img src="ATS Triumph Super Villas.jpeg" alt="Property">
-            <h3>ATS Triumph Super Villa</h3>
-            <p>Sector 104, Dwarka Expressway Gurgaon</p>
-            <p>₹9cr</p>
-        </div>
+  <script src="projects.js"></script>
+  <script>
+    const grid = document.getElementById("projectsGrid");
+    const countEl = document.getElementById("projectCount");
+    const searchInput = document.getElementById("searchInput");
+    const locationFilter = document.getElementById("locationFilter");
+    const typeFilter = document.getElementById("typeFilter");
 
-        <div>
-            <img src="ATS Santuary 105.jpeg" alt="Property">
-            <h3>ATS Santuary 105</h3>
-            <p>Delhi NCR</p>
-            <p>₹2.36cr Onwards</p>
-        </div>
-
-        <div>
-            <img src="ROF Pravasa .jpeg" alt="Property">
-            <h3>ROF Pravasa</h3>
-            <p>Sector 88A,Gurgaon</p>
-            <p>₹2.4cr Onwards</p>
-        </div>
-
-
-        <div>
-            <img src="M3M Soulitude Brochure ...jpeg" alt="Property">
-            <h3> M3M Soulitude</h3>
-            <p>sector 89,Gurgaon</p>
-            <p>₹1.3 Cr onwards</p>
-        </div>
-
-        <div>
-            <img src="Prime-Residence.jpeg" alt="property">
-            <h3>Prime Residence 65</h3>
-            <p>Sector 65,Gurgaon</p>
-            <p>₹2.4 Cr Onwards</p>
-        </div>
-
-        <div>
-            <img src="The-CORRIDORS.jpeg"  alt="Property">
-            <h3>Ireo Corridors</h3>
-            <p>Sector 67,Gurgaon</p>
-            <p>₹2.4cr Onwards</p>
-        </div>
-
-        <div>
-            <img src="Ganga Nxt 78..jpeg" alt="Property">
-            <h3>Ganga Nxt 78</h3>
-            <p>Sector 78,Gurgaon</p>
-            <p>₹1.9cr Onwards</p>
-        </div>
-
-        <div>
-            <img src="Signature Global Titanium SPR 71.jpeg" alt="Property">
-            <h3>Signature Global Titanium SPR 71</h3>
-            <p>Sector 71,Gurgaon</p>
-            <p>₹5.4cr Onwards</p>
-        </div>
-
-        <div>
-            <img src="M3M Route65_Sales.jpeg" alt="Property">
-            <h3>M3M Route65 </h3>
-            <p>Sector 65,Gurgaon</p>
-            <p>₹50 Lakh Onwards</p>
-        </div>
-        
-         <div>
-            <img src="Aashiana Aaroham 80.jpeg" alt="Property">
-            <h3>Aashiana Aaroham 80</h3>
-            <p>Sector 80,Gurgaon</p>
-            <p>₹2.9cr Onwards</p>
-        </div>
-
-        <div>
-            <img src="Navraj The Kingstown Heights.jpeg" alt="Property">
-            <h3>Navraj The Kingstown Heights</h3>
-            <p>Sector 37D,Dwarka Expressway Gurgaon</p>
-            <p>₹3.99cr Onwards</p>
-        </div>
-
-        <div>
-            <img src="Adani Samsara lvana. .jpeg" alt="Property">
-            <h3>Adani Samsara lvana</h3>
-            <p>Sector 63,Gurgaon</p>
-            <p>₹5.4cr Onwards</p>
-        </div>
-
-         <div>
-            <img src="M3M Forestia at GIC.jpeg" alt="Property">
-            <h3>M3M Forestia at GIC</h3>
-            <p>M9, Maneswar</p>
-            <p>₹2.07cr Onwards</p>
-        </div>
-
-         <div>
-            <img src="Central Park The Selene. .jpeg" alt="Property">
-            <h3>Central Park The Selene </h3>
-            <p>Sector 33,Sohna Road</p>
-            <p>₹2.5cr Onwards</p>
-        </div>
-
-         <div>
-            <img src="Suncity Monarch Residence 78.jpeg" alt="Property">
-            <h3>Suncity Monarch Residence 78</h3>
-            <p>Sector 78,Gurgaon</p>
-            <p>₹4cr Onwards</p>
-        </div>
-
-         <div>
-            <img src="Breez Polo Reserve .jpeg" alt="Property">
-            <h3>Breez Polo Reserve </h3>
-            <p>Sector 33,Sohna Road</p>
-            <p>₹1.95cr Onwards</p>
-        </div>
-
-        <div>
-            <img src="M3M Forestia West at GIC.jpeg" alt="Property">
-            <h3>M3M Forestia West at GIC</h3>
-            <p>Sector M9,Manesar</p>
-            <p>₹2cr Onwards</p>
-        </div>
-
-        <div>
-            <img src="The Prive Residence SG.jpeg" alt="Property">
-            <h3>The Prive Residence SG</h3>
-            <p>Sector 71,Gurgaon</p>
-            <p>₹6cr Onwards</p>
-        </div>
-
-        <div>
-            <img src="The DUALIS 20-80 Presenter.jpeg" alt="Property">
-            <h3>The DUALIS by Shapoorji Palloni</h3>
-            <p>Sector 46,Gurgaon</p>
-            <p>₹6.85cr Onwards</p>
-        </div>
-
-        <div>
-            <img src="SPJ Vedatam.jpeg" alt="Property">
-            <h3>SPJ Vedatam</h3>
-            <p>Sector 14,Gurgaon</p>
-            <p>₹3.5cr Onwards</p>
-        </div>
-
-          <div>
-            <img src="Smartworld The Edition Sales Deck.jpeg" alt="Property">
-            <h3>Smartworld The Edition </h3>
-            <p>Sector 66,Gurgaon</p>
-            <p>₹6.5cr Onwards</p>
-        </div>
-
-        <div>
-            <img src="Satya Levante Residences 104.jpeg" alt="Property">
-            <h3>Satya Levante Residences 104</h3>
-            <p>Sector 104,Gurgaon</p>
-            <p>₹3cr Onwards</p>
-        </div>
-
-        <div>
-            <img src="Adani The Marq 102..jpeg" alt="Property">
-            <h3>Adani The Marq 102</h3>
-            <p>Sector 102,Gurgaon </p>
-            <p>₹3.3cr Onwards</p>
-        </div>
-
-        <div>
-            <img src="The Oryza 88A .jpeg" alt="Property">
-            <h3>The Oryza 88A</h3>
-            <p>Sector 88A,Gurgaon</p>
-            <p>₹3.65cr Onwards</p>
-        </div>
-    
-
-        <div>
-            <img src="The Groove at The Santuary 105 by ATS Homekraft.jpeg" alt="Property">
-            <h3>Grove at The Santuary 105 by ATS Homekraft</h3>
-            <p>Sector 105,Gurgaon</p>
-            <p>₹90 Lakh Onwards</p>
-        </div>
-
-        <div>
-            <img src="Ganga Kashi Residence 89.jpeg" alt="Property">
-            <h3>Ganga Kashi Residence 89</h3>
-            <p>Sector 89,Gurgaon</p>
-            <p>₹2.5cr Onwards</p>
-        </div>
-
-        <div>
-            <img src="Hero Homes The Palatial .jpeg" alt="Property">
-            <h3>Hero Homes The Palatial</h3>
-            <p>Sector 104,Gurgaon</p>
-            <p>₹4.5cr Onwards</p>
-        </div>
-
-        <div>
-            <img src="Serenity Hills.jpeg" alt="Property">
-            <h3> Emaar Serenity Hills</h3>
-            <p>Sector 86,Gurgaon</p>
-            <p>₹2.99cr Onwards</p>
-        </div>
-   </section>
-
-    <!-- About -->
-    <section>
-        <h2>About Us</h2>
-        <p>
-            We help buyers and investors find the best residential
-            and commercial properties.
-        </p>
-    </section>
-
-    <!-- Contact -->
-    <section>
-        <h2>Get Instant Callback</h2>
-        <form id="callbackform">
-            <input type="text" placeholder="Your Name">
-            <input type="tel" placeholder="Phone Number">
-            <button type="submit" id="submitBtn">Contact Now</button>
-        </form>
-    </section>
-    <!-- Footer -->
-    <footer style="padding: 20px; font-family: Arial, sans-serif; background: #f4f4f4; text-align: center; margin-top: 40px;">
-        <p>&copy; 2026 Property Guys Estate (The Green Realty). All rights reserved.</p>
-        <p>Property Guys Estate is a registered MSME enterprise providing real estate advisory services.</p>
-        <p>
-            <a href="about.html">About Us</a> | 
-            <a href="privacy-policy.html">Privacy Policy</a> | 
-            <a href="terms.html">Terms & Conditions</a>
-        </p>
-    </footer>
-
-    <script src="script.js"></script>
-	<!-- =========================================================
-     ATS GRANDSTAND 99A - PROPERTY GUYS ESTATE
-     ========================================================= -->
-
-<section class="ats-grandstand-listing">
-
-    <!-- HERO BANNER -->
-    <div class="ats-hero">
-        <img 
-            src="images/ats-grandstand-99a-banner.png"
-            alt="ATS Grandstand 99A Sector 99A Gurugram"
-        >
-    </div>
-
-    <!-- PROJECT INTRO -->
-    <div class="ats-intro">
-
-        <div class="ats-intro-left">
-
-            <span class="ats-location">
-                SECTOR 99A, GURUGRAM
-            </span>
-
-            <h1>ATS Grandstand 99A</h1>
-
-            <p class="ats-subtitle">
-                Premium Residential Apartments on Dwarka Expressway
-            </p>
-
-            <p>
-                ATS Grandstand 99A is a premium residential development
-                located in Sector 99A, Gurugram, strategically positioned
-                along the Dwarka Expressway corridor.
-            </p>
-
-            <p>
-                Designed with spacious residences, landscaped surroundings
-                and lifestyle-focused amenities, the project offers a
-                premium residential address in one of Gurugram's important
-                growth corridors.
-            </p>
-
-        </div>
-
-        <div class="ats-price-card">
-
-            <span>PRICE STARTS FROM</span>
-
-            <strong>₹2.82 Cr*</strong>
-
-            <small>Onwards</small>
-
-            <a 
-                href="https://wa.me/919518208840?text=Hi%2C%20I%20am%20interested%20in%20ATS%20Grandstand%2099A.%20Please%20share%20the%20latest%20price%20list%2C%20floor%20plans%20and%20availability."
-                target="_blank"
-                rel="noopener"
-                class="ats-whatsapp"
-            >
-                WhatsApp for Details
+    function renderProjects(list) {
+      countEl.textContent = `Showing ${list.length} of ${PROJECTS.length} Projects`;
+      grid.innerHTML = list.map(p => {
+        const waText = encodeURIComponent(`Hi, I am interested in ${p.name} (${p.location}). Please share the latest price list, floor plans and availability.`);
+        return `
+          <article class="card">
+            <a href="project.html?id=${encodeURIComponent(p.slug)}" class="card-img-wrap">
+              <img src="${p.image}" alt="${p.name}" loading="lazy" onerror="this.src='logo.jpeg'" />
+              <span class="badge">${p.type}</span>
             </a>
-
-        </div>
-
-    </div>
-
-
-    <!-- QUICK INFORMATION -->
-    <div class="ats-section">
-
-        <h2>ATS Grandstand 99A – Quick Details</h2>
-
-        <div class="ats-info-grid">
-
-            <div class="ats-info-box">
-                <span>PROJECT</span>
-                <strong>ATS Grandstand</strong>
+            <div class="card-body">
+              <a href="project.html?id=${encodeURIComponent(p.slug)}" class="card-title">${p.name}</a>
+              <div class="card-loc"><i class="fa-solid fa-location-dot"></i> ${p.location}</div>
+              <div class="card-price">${p.price}</div>
+              <div class="card-actions">
+                <a href="project.html?id=${encodeURIComponent(p.slug)}" class="btn-detail">View Details</a>
+                <a href="https://wa.me/${SITE_CONFIG.whatsapp}?text=${waText}" target="_blank" rel="noopener" class="btn-wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+              </div>
             </div>
-
-            <div class="ats-info-box">
-                <span>LOCATION</span>
-                <strong>Sector 99A, Gurugram</strong>
-            </div>
-
-            <div class="ats-info-box">
-                <span>ADDRESS</span>
-                <strong>Dwarka Expressway Corridor</strong>
-            </div>
-
-            <div class="ats-info-box">
-                <span>PROPERTY TYPE</span>
-                <strong>Premium Apartments</strong>
-            </div>
-
-            <div class="ats-info-box">
-                <span>PRICE</span>
-                <strong>₹2.82 Cr* Onwards</strong>
-            </div>
-
-            <div class="ats-info-box">
-                <span>STATUS</span>
-                <strong>Contact for Current Availability</strong>
-            </div>
-
-        </div>
-
-    </div>
-
-
-    <!-- PROJECT HIGHLIGHTS -->
-    <div class="ats-section">
-
-        <h2>Project Highlights</h2>
-
-        <div class="ats-feature-grid">
-
-            <div class="ats-feature">
-                <div class="ats-icon">◆</div>
-                <div>
-                    <strong>Prime Location</strong>
-                    <p>Located in Sector 99A, Gurugram.</p>
-                </div>
-            </div>
-
-            <div class="ats-feature">
-                <div class="ats-icon">◆</div>
-                <div>
-                    <strong>Dwarka Expressway</strong>
-                    <p>Strategically located along the Dwarka Expressway corridor.</p>
-                </div>
-            </div>
-
-            <div class="ats-feature">
-                <div class="ats-icon">◆</div>
-                <div>
-                    <strong>Spacious Residences</strong>
-                    <p>Thoughtfully planned apartment layouts with spacious living areas.</p>
-                </div>
-            </div>
-
-            <div class="ats-feature">
-                <div class="ats-icon">◆</div>
-                <div>
-                    <strong>Landscaped Surroundings</strong>
-                    <p>Green spaces and landscaped areas form an important part of the development.</p>
-                </div>
-            </div>
-
-            <div class="ats-feature">
-                <div class="ats-icon">◆</div>
-                <div>
-                    <strong>Premium Lifestyle</strong>
-                    <p>A residential environment designed around modern lifestyle requirements.</p>
-                </div>
-            </div>
-
-            <div class="ats-feature">
-                <div class="ats-icon">◆</div>
-                <div>
-                    <strong>Excellent Connectivity</strong>
-                    <p>Convenient connectivity towards major destinations in Delhi-NCR.</p>
-                </div>
-            </div>
-
-        </div>
-
-    </div>
-
-
-    <!-- FLOOR PLANS -->
-    <div class="ats-section">
-
-        <h2>Floor Plans & Apartment Layouts</h2>
-
-        <p>
-            ATS Grandstand features thoughtfully planned residences with
-            spacious living and dining areas, bedrooms, kitchens, bathrooms,
-            dress areas and balconies.
-        </p>
-
-        <div class="ats-floorplan-grid">
-
-            <div class="ats-floorplan-box">
-                <h3>Apartment Floor Plans</h3>
-
-                <p>
-                    Detailed floor plans are available on request.
-                </p>
-
-                <a
-                    href="https://wa.me/919518208840?text=Hi%2C%20please%20share%20the%20ATS%20Grandstand%2099A%20floor%20plans."
-                    target="_blank"
-                    rel="noopener"
-                    class="ats-outline-button"
-                >
-                    Get Floor Plans
-                </a>
-            </div>
-
-            <div class="ats-floorplan-box">
-                <h3>Latest Availability</h3>
-
-                <p>
-                    Get the latest available units, sizes, floors and
-                    price breakup directly from Property Guys Estate.
-                </p>
-
-                <a
-                    href="https://wa.me/919518208840?text=Hi%2C%20please%20share%20the%20latest%20ATS%20Grandstand%2099A%20availability."
-                    target="_blank"
-                    rel="noopener"
-                    class="ats-outline-button"
-                >
-                    Check Availability
-                </a>
-            </div>
-
-        </div>
-
-    </div>
-
-
-    <!-- AMENITIES -->
-    <div class="ats-section">
-
-        <h2>Lifestyle & Amenities</h2>
-
-        <div class="ats-amenities">
-
-            <div>Swimming Pool</div>
-            <div>Clubhouse</div>
-            <div>Gymnasium</div>
-            <div>Landscaped Green Areas</div>
-            <div>Kids' Play Area</div>
-            <div>Jogging / Walking Areas</div>
-            <div>Indoor / Outdoor Recreation</div>
-            <div>Security & Gated Community</div>
-
-        </div>
-
-    </div>
-
-
-    <!-- LOCATION -->
-    <div class="ats-section ats-location-section">
-
-        <h2>Location Advantage</h2>
-
-        <div class="ats-location-content">
-
-            <div>
-                <h3>Sector 99A, Gurugram</h3>
-
-                <p>
-                    The project is located in Sector 99A, Gurugram,
-                    along the Dwarka Expressway corridor.
-                </p>
-
-                <ul>
-                    <li>Strategic location in New Gurugram</li>
-                    <li>Direct access towards Dwarka Expressway corridor</li>
-                    <li>Connectivity towards Delhi-NCR</li>
-                    <li>Growing residential and infrastructure corridor</li>
-                </ul>
-
-            </div>
-
-        </div>
-
-    </div>
-
-
-    <!-- PRICE -->
-    <div class="ats-price-section">
-
-        <div>
-
-            <span>STARTING PRICE</span>
-
-            <h2>₹2.82 Cr*</h2>
-
-            <p>Onwards</p>
-
-        </div>
-
-        <div>
-
-            <h3>Want the latest price?</h3>
-
-            <p>
-                Get the latest price list, available inventory,
-                floor plans and payment details.
-            </p>
-
-            <a
-                href="https://wa.me/919518208840?text=Hi%2C%20I%20want%20the%20latest%20price%20list%20for%20ATS%20Grandstand%2099A."
-                target="_blank"
-                rel="noopener"
-                class="ats-gold-button"
-            >
-                Get Price List
-            </a>
-
-        </div>
-
-    </div>
-
-
-    <!-- FINAL CTA -->
-    <div class="ats-final-cta">
-
-        <h2>Interested in ATS Grandstand 99A?</h2>
-
-        <p>
-            Get complete project details, latest prices, floor plans,
-            availability and site visit assistance from Property Guys Estate.
-        </p>
-
-        <div class="ats-cta-buttons">
-
-            <a
-                href="https://wa.me/919518208840?text=Hi%2C%20I%20am interested in ATS Grandstand 99A. Please call me."
-                target="_blank"
-                rel="noopener"
-                class="ats-gold-button"
-            >
-                WhatsApp Now
-            </a>
-
-            <a
-                href="#contact"
-                class="ats-white-button"
-            >
-                Enquire Now
-            </a>
-
-        </div>
-
-    </div>
-
-
-    <!-- DISCLAIMER -->
-    <div class="ats-disclaimer">
-
-        <strong>Disclaimer:</strong>
-        The information displayed on this page is for general
-        informational purposes only. Prices, availability, specifications,
-        offers, payment plans and other project details are subject to
-        change. Please verify the latest information and applicable
-        charges before making any purchase or investment decision.
-
-        <br><br>
-
-        <strong>*Starting price:</strong>
-        ₹2.82 Crore onwards, subject to applicable terms, charges,
-        inventory and availability.
-
-    </div>
-
-</section>
-
-
-
-<!-- =========================================================
-     ATS GRANDSTAND CSS
-     ========================================================= -->
-
-<style>
-
-.ats-grandstand-listing {
-    max-width: 1200px;
-    margin: 50px auto;
-    padding: 0 20px;
-    font-family: Arial, Helvetica, sans-serif;
-    color: #222;
-}
-
-
-/* HERO */
-
-.ats-hero {
-    width: 100%;
-    overflow: hidden;
-    border-radius: 18px;
-    box-shadow: 0 15px 40px rgba(0,0,0,0.18);
-}
-
-.ats-hero img {
-    width: 100%;
-    height: auto;
-    display: block;
-}
-
-
-/* INTRO */
-
-.ats-intro {
-    display: grid;
-    grid-template-columns: 1fr 330px;
-    gap: 45px;
-    align-items: center;
-    padding: 55px 0 30px;
-}
-
-.ats-location {
-    color: #a47b18;
-    font-size: 14px;
-    font-weight: 700;
-    letter-spacing: 2px;
-}
-
-.ats-intro h1 {
-    font-family: Georgia, serif;
-    font-size: 48px;
-    margin: 10px 0;
-    color: #171717;
-}
-
-.ats-subtitle {
-    font-size: 21px;
-    color: #8c6918;
-    font-weight: 600;
-}
-
-.ats-intro p {
-    line-height: 1.8;
-    color: #5b5b5b;
-}
-
-
-/* PRICE CARD */
-
-.ats-price-card {
-    background: linear-gradient(145deg, #17120a, #30240f);
-    color: #fff;
-    padding: 35px;
-    border-radius: 15px;
-    text-align: center;
-    border: 1px solid #c49a35;
-    box-shadow: 0 15px 35px rgba(0,0,0,0.18);
-}
-
-.ats-price-card span {
-    font-size: 12px;
-    letter-spacing: 2px;
-}
-
-.ats-price-card strong {
-    display: block;
-    color: #e2bd63;
-    font-family: Georgia, serif;
-    font-size: 39px;
-    margin-top: 12px;
-}
-
-.ats-price-card small {
-    display: block;
-    font-size: 15px;
-    margin-bottom: 25px;
-}
-
-.ats-whatsapp {
-    display: block;
-    background: #168c4a;
-    color: #fff;
-    padding: 14px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: 700;
-}
-
-
-/* SECTIONS */
-
-.ats-section {
-    padding: 45px 0;
-}
-
-.ats-section h2 {
-    font-family: Georgia, serif;
-    font-size: 30px;
-    margin-bottom: 25px;
-    color: #171717;
-}
-
-.ats-section h2:after {
-    content: "";
-    display: block;
-    width: 60px;
-    height: 3px;
-    background: #b68a27;
-    margin-top: 10px;
-}
-
-
-/* INFO GRID */
-
-.ats-info-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-}
-
-.ats-info-box {
-    padding: 22px;
-    background: #f8f6f0;
-    border: 1px solid #eee5d0;
-    border-radius: 9px;
-}
-
-.ats-info-box span {
-    display: block;
-    color: #8c8c8c;
-    font-size: 11px;
-    letter-spacing: 1px;
-    margin-bottom: 8px;
-}
-
-.ats-info-box strong {
-    font-size: 15px;
-}
-
-
-/* FEATURES */
-
-.ats-feature-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 18px;
-}
-
-.ats-feature {
-    display: flex;
-    gap: 15px;
-    padding: 22px;
-    background: #faf9f5;
-    border-radius: 9px;
-    border: 1px solid #eee7d8;
-}
-
-.ats-icon {
-    color: #b68a27;
-    font-size: 20px;
-}
-
-.ats-feature strong {
-    font-size: 17px;
-}
-
-.ats-feature p {
-    margin: 6px 0 0;
-    color: #666;
-    line-height: 1.6;
-}
-
-
-/* FLOOR PLAN */
-
-.ats-floorplan-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-}
-
-.ats-floorplan-box {
-    padding: 30px;
-    border: 1px solid #e4dccb;
-    border-radius: 12px;
-}
-
-.ats-floorplan-box h3 {
-    font-family: Georgia, serif;
-    font-size: 22px;
-}
-
-.ats-floorplan-box p {
-    color: #666;
-    line-height: 1.7;
-}
-
-.ats-outline-button {
-    display: inline-block;
-    border: 1px solid #b68a27;
-    color: #8c6918;
-    padding: 11px 18px;
-    border-radius: 5px;
-    text-decoration: none;
-    font-weight: 700;
-}
-
-
-/* AMENITIES */
-
-.ats-amenities {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 12px;
-}
-
-.ats-amenities div {
-    padding: 18px;
-    text-align: center;
-    background: #f8f6f0;
-    border-radius: 7px;
-    font-weight: 600;
-}
-
-
-/* LOCATION */
-
-.ats-location-content {
-    background: #f8f6f0;
-    padding: 30px;
-    border-radius: 12px;
-}
-
-.ats-location-content h3 {
-    font-family: Georgia, serif;
-    font-size: 25px;
-}
-
-.ats-location-content p,
-.ats-location-content li {
-    color: #5f5f5f;
-    line-height: 1.8;
-}
-
-
-/* PRICE SECTION */
-
-.ats-price-section {
-    margin: 30px 0;
-    padding: 40px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
-    align-items: center;
-    background: linear-gradient(145deg, #15110a, #2c220f);
-    color: #fff;
-    border-radius: 15px;
-}
-
-.ats-price-section span {
-    font-size: 12px;
-    letter-spacing: 2px;
-}
-
-.ats-price-section h2 {
-    color: #e1b956;
-    font-family: Georgia, serif;
-    font-size: 45px;
-    margin: 10px 0 0;
-}
-
-.ats-price-section h3 {
-    font-family: Georgia, serif;
-    font-size: 27px;
-}
-
-.ats-price-section p {
-    color: #ddd;
-}
-
-
-/* BUTTONS */
-
-.ats-gold-button {
-    display: inline-block;
-    background: #c49a35;
-    color: #111;
-    padding: 14px 25px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: 700;
-}
-
-.ats-white-button {
-    display: inline-block;
-    background: #fff;
-    color: #111;
-    padding: 14px 25px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: 700;
-}
-
-
-/* FINAL CTA */
-
-.ats-final-cta {
-    text-align: center;
-    padding: 55px 30px;
-    background: #111;
-    color: #fff;
-    border-radius: 15px;
-}
-
-.ats-final-cta h2 {
-    font-family: Georgia, serif;
-    font-size: 32px;
-}
-
-.ats-final-cta p {
-    max-width: 700px;
-    margin: 0 auto 25px;
-    color: #ccc;
-    line-height: 1.7;
-}
-
-.ats-cta-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    flex-wrap: wrap;
-}
-
-
-/* DISCLAIMER */
-
-.ats-disclaimer {
-    margin-top: 25px;
-    padding: 18px;
-    background: #f5f5f5;
-    color: #777;
-    font-size: 11px;
-    line-height: 1.7;
-    border-radius: 7px;
-}
-
-
-/* MOBILE */
-
-@media (max-width: 768px) {
-
-    .ats-intro {
-        grid-template-columns: 1fr;
-        gap: 25px;
+          </article>
+        `;
+      }).join("");
     }
 
-    .ats-intro h1 {
-        font-size: 35px;
+    function filterProjects() {
+      const q = searchInput.value.toLowerCase().trim();
+      const loc = locationFilter.value.toLowerCase();
+      const typ = typeFilter.value.toLowerCase();
+      const filtered = PROJECTS.filter(p => {
+        const matchText = !q || p.name.toLowerCase().includes(q) || p.location.toLowerCase().includes(q) || (p.developer || "").toLowerCase().includes(q);
+        const matchLoc = !loc || p.corridor.toLowerCase().includes(loc);
+        const matchType = !typ || p.type.toLowerCase().includes(typ);
+        return matchText && matchLoc && matchType;
+      });
+      renderProjects(filtered);
     }
 
-    .ats-info-grid {
-        grid-template-columns: 1fr 1fr;
-    }
+    searchInput.addEventListener("input", filterProjects);
+    locationFilter.addEventListener("change", filterProjects);
+    typeFilter.addEventListener("change", filterProjects);
+    renderProjects(PROJECTS);
 
-    .ats-feature-grid {
-        grid-template-columns: 1fr;
-    }
+    document.getElementById("callbackform").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("leadName").value.trim();
+      const phone = document.getElementById("leadPhone").value.trim();
+      const msg = encodeURIComponent(`Hi Property Guys Estate, my name is ${name} (${phone}). Please call me back regarding Gurugram properties.`);
+      window.open(`https://wa.me/${SITE_CONFIG.whatsapp}?text=${msg}`, "_blank");
+    });
+  </script>
 
-    .ats-floorplan-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .ats-amenities {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .ats-price-section {
-        grid-template-columns: 1fr;
-    }
-
-}
-
-@media (max-width: 480px) {
-
-    .ats-grandstand-listing {
-        padding: 0 12px;
-    }
-
-    .ats-info-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .ats-amenities {
-        grid-template-columns: 1fr;
-    }
-
-    .ats-intro h1 {
-        font-size: 30px;
-    }
-
-    .ats-price-card strong {
-        font-size: 32px;
-    }
-
-}
-
-</style>
+  <!-- AiSensy WhatsApp Widget -->
+  <script type="text/javascript" src="https://d3mkw6s8thqya7.cloudfront.net/integration-plugin.js" id="aisensy-wa-widget" widget-id="aabma0"></script>
 </body>
 </html>
