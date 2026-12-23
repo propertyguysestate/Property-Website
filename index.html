@@ -143,7 +143,7 @@
   <section class="hero" id="top">
     <div class="hero-eyebrow"><i class="fa-solid fa-crown"></i> Signature Real Estate Portfolio</div>
     <h2>Luxury Real Estate</h2>
-    <p>Curated residences, builder floors &amp; commercial landmarks by <strong>Property Guys Estate</strong> across Gurugram, Delhi &amp; Dubai (<strong id="heroProjectCount">57+</strong> projects).</p>
+    <p>Curated residences, builder floors &amp; commercial landmarks by <strong>Property Guys Estate</strong> across Gurugram, Delhi &amp; Dubai (<strong id="heroProjectCount">180+</strong> projects).</p>
     <div class="search-shell">
       <input type="text" id="searchInput" placeholder="Search project name, sector, or developer..." oninput="renderListings()" />
       <select id="corridorFilter" onchange="syncCorridorTab()">
@@ -164,13 +164,13 @@
         <option value="Villa">Villa</option>
         <option value="Commercial">Commercial</option>
       </select>
-      <button class="search-btn" onclick="renderListings()"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+      <button class="search-btn" onclick="runHeroSearch()"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
     </div>
   </section>
 
   <div class="stats-strip">
     <div class="stats-grid">
-      <div class="stat-item"><i class="fa-solid fa-building-columns"></i><strong id="statTotalProjects">57+</strong><span>Projects Listed</span></div>
+      <div class="stat-item"><i class="fa-solid fa-building-columns"></i><strong id="statTotalProjects">180+</strong><span>Projects Listed</span></div>
       <div class="stat-item"><i class="fa-brands fa-youtube"></i><strong id="statVideoTours">125</strong><span>Long-Form Video Tours</span></div>
       <div class="stat-item"><i class="fa-solid fa-globe"></i><strong>3 Markets</strong><span>Gurugram &bull; Delhi &bull; Dubai</span></div>
     </div>
@@ -349,8 +349,9 @@
       "pioneer-alura": "Golf Course Ext."
     };
 
-    document.getElementById("heroProjectCount").textContent = PROJECTS.length + "+";
-    document.getElementById("statTotalProjects").textContent = PROJECTS.length + "+";
+    const totalCatalogCount = PROJECTS.length + VIDEO_TOURS.length;
+    document.getElementById("heroProjectCount").textContent = totalCatalogCount + "+";
+    document.getElementById("statTotalProjects").textContent = totalCatalogCount + "+";
 
     let slideIdx = 0;
     const slides = document.querySelectorAll(".banner-slide");
@@ -404,6 +405,9 @@
         }
       } catch (e) {}
       VIDEO_TOURS.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+      const totalNow = PROJECTS.length + VIDEO_TOURS.length;
+      document.getElementById("heroProjectCount").textContent = totalNow + "+";
+      document.getElementById("statTotalProjects").textContent = totalNow + "+";
       document.getElementById("statVideoTours").textContent = VIDEO_TOURS.length;
       document.getElementById("videoTabCount").textContent = VIDEO_TOURS.length;
       renderFounders();
@@ -510,6 +514,14 @@
       window.open(`https://wa.me/919518208840?text=${encodeURIComponent(`Hi Property Guys Estate, I am ${n} (${ph}), interested in ${c}.`)}`, "_blank");
     });
 
+        function runHeroSearch() {
+      renderListings();
+      const sec = document.getElementById("projects");
+      if (sec) sec.scrollIntoView({ behavior: "smooth" });
+    }
+    document.getElementById("searchInput").addEventListener("keydown", function(e) {
+      if (e.key === "Enter") { e.preventDefault(); runHeroSearch(); }
+    });
     document.addEventListener("DOMContentLoaded", initTours);
   </script>
   <script>
